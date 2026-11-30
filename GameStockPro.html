@@ -556,6 +556,10 @@ function reducer(state,action){
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
     }
+    case "AJUSTES_3011C":{
+      // 30/11/2026: el resumen de esta semana salio antes de aplicar los vendidos nuevos y sin "lo que mas sube/baja"; se vuelve a mostrar una vez
+      next={...state,resumenVisto:null,flags:{...(state.flags||{}),ajustes3011c:true}};break;
+    }
     case "AJUSTES_3011B":{
       // Juan 30/11/2026: compra en Amazon Wonder Boy Anniversary Collection Collector's Edition (PS4, Strictly Limited) por 37,99 (Black Friday -62%)
       const id=1764200000002;
@@ -2313,6 +2317,7 @@ function App(){
     if(!f.ajustes2611a){dispatch({type:"AJUSTES_2611A"});setTimeout(()=>subirNube(),30000);}
     if(!f.ajustes3011a){dispatch({type:"AJUSTES_3011A"});setTimeout(()=>subirNube(),31000);}
     if(!f.ajustes3011b){dispatch({type:"AJUSTES_3011B"});setTimeout(()=>subirNube(),32000);}
+    if(!f.ajustes3011c){dispatch({type:"AJUSTES_3011C"});setTimeout(()=>subirNube(),33000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
