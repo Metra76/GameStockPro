@@ -1072,7 +1072,17 @@ function reducer(state,action){
     case "ADD_POKEMON":
       next={...state,pokemon:[...( state.pokemon||[]),{...action.payload,id:Date.now()}]};break;
     case "UPDATE_POKEMON":
-      next={...state,pokemon:(state.pokemon||[]).map(p=>p.id===action.payload.id?action.payload:p)};break;
+      // Si cambia el valor de mercado se guarda en su historial de precios (para el resumen semanal: lo que mas sube/baja)
+      next={...state,pokemon:(state.pokemon||[]).map(p=>{
+        if(p.id!==action.payload.id) return p;
+        const n={...action.payload};const antes=+p.precioMercado||0,ahora=+n.precioMercado||0;
+        if(ahora>0&&Math.abs(ahora-antes)>=0.01){
+          const hoyD=new Date().toISOString().split("T")[0];
+          let ph=[...(p.priceHistory||[])];
+          if(!ph.length&&antes>0) ph.push({date:p.priceUpdated&&p.priceUpdated<hoyD?p.priceUpdated:"2000-01-01",price:antes});
+          ph=ph.filter(e=>e.date!==hoyD);ph.push({date:hoyD,price:ahora});n.priceHistory=ph.slice(-60);
+        }
+        return n;})};break;
     case "DELETE_POKEMON":
       next={...state,pokemon:(state.pokemon||[]).filter(p=>p.id!==action.payload)};break;
     case "ADD_POKEMON_VENTA":
@@ -2230,13 +2240,17 @@ function App(){
       const ben=ing-vs.reduce((a,m)=>a+costeDe(m)*m.cantidad+(m.ebayFee||0),0);
       const vender=st.products.filter(p=>sobraDe(p)>0).map(p=>({p,m:{motivo:`${sobraDe(p)} ud${sobraDe(p)!==1?"s":""} · ${fmt(sobraDe(p)*(p.valorMercado||p.precioCompra||0))} €`},t:sobraDe(p)*(p.valorMercado||p.precioCompra||0)})).sort((a,b)=>b.t-a.t).slice(0,5);
       // Lo que mas sube y mas baja: cambio de valor de cada producto en stock durante la semana (historial de precios)
-      const movs=st.products.filter(p=>(p.stock||0)>0&&(p.priceHistory||[]).length>=2).map(p=>{
-        const ph=p.priceHistory;const prev=[...ph].reverse().find(e=>e.date<hace7);const cambio=ph.some(e=>e.date>=hace7);
-        const ahora=p.valorMercado||0;const antes=prev?prev.price:0;
-        return (cambio&&antes>0&&ahora>0&&Math.abs(ahora-antes)>=0.5)?{p,antes,ahora,dif:ahora-antes,pct:(ahora-antes)/antes*100}:null;}).filter(Boolean);
-      const suben=movs.filter(x=>x.dif>0).sort((a,b)=>b.pct-a.pct).slice(0,5);
-      const bajan=movs.filter(x=>x.dif<0).sort((a,b)=>a.pct-b.pct).slice(0,5);
-      setResumen({desde:base.d,secs,nVentas:vs.length,ing,ben,vender,suben,bajan});
+      const movDe=(p,ahora)=>{
+        const ph=p.priceHistory||[];if(ph.length<2) return null;
+        const prev=[...ph].reverse().find(e=>e.date<hace7);const cambio=ph.some(e=>e.date>=hace7);
+        const antes=prev?prev.price:0;ahora=ahora||0;
+        return (cambio&&antes>0&&ahora>0&&Math.abs(ahora-antes)>=0.5)?{p,antes,ahora,dif:ahora-antes,pct:(ahora-antes)/antes*100}:null;};
+      const movJ=st.products.filter(p=>(p.stock||0)>0&&seccionDe(p.categoria)!=="cartas").map(p=>movDe(p,p.valorMercado)).filter(Boolean);
+      const movC=[...st.products.filter(p=>(p.stock||0)>0&&seccionDe(p.categoria)==="cartas").map(p=>movDe(p,p.valorMercado)),
+        ...(st.pokemon||[]).map(p=>movDe(p,p.precioMercado))].filter(Boolean);
+      const top=(arr,s)=>arr.filter(x=>s>0?x.dif>0:x.dif<0).sort((a,b)=>s>0?b.pct-a.pct:a.pct-b.pct).slice(0,5);
+      const suben=top(movJ,1),bajan=top(movJ,-1),subenC=top(movC,1),bajanC=top(movC,-1);
+      setResumen({desde:base.d,secs,nVentas:vs.length,ing,ben,vender,suben,bajan,subenC,bajanC});
       setModal("resumen");
       dispatch({type:"SET_RESUMEN_VISTO",payload:semana});
       try{
@@ -3807,7 +3821,7 @@ function App(){
           </div>))}
         <div style={{fontSize:13,margin:"12px 0 4px",fontWeight:700}}>Ventas de la semana</div>
         <div style={{fontSize:13,color:"var(--text2)"}}>{resumen.nVentas===0?"Ninguna.":H(`${resumen.nVentas} ventas · ${fmt(resumen.ing)} € · beneficio ${resumen.ben>=0?"+":""}${fmt(resumen.ben)} €`)}</div>
-        {[["Lo que más sube",resumen.suben||[],"var(--green)"],["Lo que más baja",resumen.bajan||[],"var(--red)"]].map(([tit,arr,col])=><div key={tit}>
+        {[["Juegos: lo que más sube",resumen.suben||[],"var(--green)"],["Juegos: lo que más baja",resumen.bajan||[],"var(--red)"],["Cartas: lo que más sube",resumen.subenC||[],"var(--green)"],["Cartas: lo que más baja",resumen.bajanC||[],"var(--red)"]].map(([tit,arr,col])=><div key={tit}>
           <div style={{fontSize:13,margin:"12px 0 4px",fontWeight:700}}>{tit}</div>
           {arr.length===0?<div style={{fontSize:13,color:"var(--text2)"}}>Sin cambios esta semana.</div>:
           arr.map(x=><div key={x.p.id} style={{display:"flex",justifyContent:"space-between",gap:8,fontSize:12.5,padding:"3px 0"}}><span style={{overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{x.p.nombre}</span><span style={{flex:"none",fontWeight:700,color:col}}>{H(`${fmt(x.antes)} → ${fmt(x.ahora)} €`)}{` (${x.pct>=0?"+":""}${x.pct.toFixed(0)} %)`}</span></div>)}
