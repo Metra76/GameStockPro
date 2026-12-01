@@ -2246,12 +2246,13 @@ function App(){
         const prev=[...ph].reverse().find(e=>e.date<hace7);const cambio=ph.some(e=>e.date>=hace7);
         const antes=prev?prev.price:0;ahora=ahora||0;
         return (cambio&&antes>0&&ahora>0&&Math.abs(ahora-antes)>=0.5)?{p,antes,ahora,dif:ahora-antes,pct:(ahora-antes)/antes*100}:null;};
-      const movJ=st.products.filter(p=>(p.stock||0)>0&&seccionDe(p.categoria)!=="cartas").map(p=>movDe(p,p.valorMercado)).filter(Boolean);
+      const movJ=st.products.filter(p=>(p.stock||0)>0&&seccionDe(p.categoria)==="juegos").map(p=>movDe(p,p.valorMercado)).filter(Boolean);
+      const movZ=st.products.filter(p=>(p.stock||0)>0&&seccionDe(p.categoria)==="zapatillas").map(p=>movDe(p,p.valorMercado)).filter(Boolean);
       const movC=[...st.products.filter(p=>(p.stock||0)>0&&seccionDe(p.categoria)==="cartas").map(p=>movDe(p,p.valorMercado)),
         ...(st.pokemon||[]).map(p=>movDe(p,p.precioMercado))].filter(Boolean);
       const top=(arr,s)=>arr.filter(x=>s>0?x.dif>0:x.dif<0).sort((a,b)=>s>0?b.pct-a.pct:a.pct-b.pct).slice(0,5);
-      const suben=top(movJ,1),bajan=top(movJ,-1),subenC=top(movC,1),bajanC=top(movC,-1);
-      setResumen({desde:base.d,secs,nVentas:vs.length,ing,ben,vender,suben,bajan,subenC,bajanC});setResPag(0);
+      const suben=top(movJ,1),bajan=top(movJ,-1),subenC=top(movC,1),bajanC=top(movC,-1),subenZ=top(movZ,1),bajanZ=top(movZ,-1);
+      setResumen({desde:base.d,secs,nVentas:vs.length,ing,ben,vender,suben,bajan,subenC,bajanC,subenZ,bajanZ});setResPag(0);
       setModal("resumen");
       dispatch({type:"SET_RESUMEN_VISTO",payload:semana});
       try{
@@ -3810,8 +3811,8 @@ function App(){
         }} saveLabel="Pasar a stock"/>
       </Sheet>}
 
-      {modal==="resumen"&&resumen&&<Sheet onClose={()=>setModal(null)} title={resPag===0?`Resumen de la semana`:`Resumen de la semana · Cartas`}>
-        <div style={{fontSize:12,color:"var(--text3)",marginBottom:10}}>Del {resumen.desde.split("-").reverse().join("/")} a hoy · página {resPag+1} de 2</div>
+      {modal==="resumen"&&resumen&&<Sheet onClose={()=>setModal(null)} title={resPag===0?`Resumen de la semana`:resPag===1?`Resumen de la semana · Zapatillas`:`Resumen de la semana · Cartas`}>
+        <div style={{fontSize:12,color:"var(--text3)",marginBottom:10}}>Del {resumen.desde.split("-").reverse().join("/")} a hoy · página {resPag+1} de 3</div>
         {resPag===0&&<>
         {resumen.secs.map(x=>(
           <div key={x.k} style={{display:"flex",justifyContent:"space-between",alignItems:"baseline",padding:"9px 0",borderBottom:"1px solid var(--border)"}}>
@@ -3824,14 +3825,14 @@ function App(){
         <div style={{fontSize:13,margin:"12px 0 4px",fontWeight:700}}>Ventas de la semana</div>
         <div style={{fontSize:13,color:"var(--text2)"}}>{resumen.nVentas===0?"Ninguna.":H(`${resumen.nVentas} ventas · ${fmt(resumen.ing)} € · beneficio ${resumen.ben>=0?"+":""}${fmt(resumen.ben)} €`)}</div>
         </>}
-        {resPag===1&&(()=>{const c=resumen.secs.find(x=>x.k==="cartas");return c?<div style={{display:"flex",justifyContent:"space-between",alignItems:"baseline",padding:"9px 0",borderBottom:"1px solid var(--border)"}}>
-            <span style={{fontWeight:700,fontSize:13.5}}>Valor de las cartas</span>
+        {resPag>0&&(()=>{const c=resumen.secs.find(x=>x.k===(resPag===1?"zapatillas":"cartas"));return c?<div style={{display:"flex",justifyContent:"space-between",alignItems:"baseline",padding:"9px 0",borderBottom:"1px solid var(--border)"}}>
+            <span style={{fontWeight:700,fontSize:13.5}}>{resPag===1?"Valor de las zapatillas":"Valor de las cartas"}</span>
             <span style={{textAlign:"right"}}>
               <span style={{fontFamily:"var(--display)",fontSize:14}}>{H(`${fmt(c.ahora)} €`)}</span>
               <span style={{display:"block",fontSize:11.5,fontWeight:700,color:c.dif>=0?"var(--green)":"var(--red)"}}>{H(`${c.dif>=0?"+":""}${fmt(c.dif)} €`)}{!priv&&c.antes>0?` (${c.dif>=0?"+":""}${(c.dif/c.antes*100).toFixed(1)} %)`:""}</span>
             </span>
           </div>:null;})()}
-        {(resPag===0?[["Lo que más sube",resumen.suben||[],"var(--green)"],["Lo que más baja",resumen.bajan||[],"var(--red)"]]:[["Lo que más sube",resumen.subenC||[],"var(--green)"],["Lo que más baja",resumen.bajanC||[],"var(--red)"]]).map(([tit,arr,col])=><div key={tit}>
+        {[["Lo que más sube",(resPag===0?resumen.suben:resPag===1?resumen.subenZ:resumen.subenC)||[],"var(--green)"],["Lo que más baja",(resPag===0?resumen.bajan:resPag===1?resumen.bajanZ:resumen.bajanC)||[],"var(--red)"]].map(([tit,arr,col])=><div key={tit}>
           <div style={{fontSize:13,margin:"12px 0 4px",fontWeight:700}}>{tit}</div>
           {arr.length===0?<div style={{fontSize:13,color:"var(--text2)"}}>Sin cambios esta semana.</div>:
           arr.map(x=><div key={x.p.id} style={{display:"flex",justifyContent:"space-between",gap:8,fontSize:12.5,padding:"3px 0"}}><span style={{overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{x.p.nombre}</span><span style={{flex:"none",fontWeight:700,color:col}}>{H(`${fmt(x.antes)} → ${fmt(x.ahora)} €`)}{` (${x.pct>=0?"+":""}${x.pct.toFixed(0)} %)`}</span></div>)}
@@ -3840,7 +3841,7 @@ function App(){
           <div style={{fontSize:13,margin:"12px 0 4px",fontWeight:700}}>Repetidos para vender</div>
           {resumen.vender.map(({p,m})=><div key={p.id} style={{display:"flex",justifyContent:"space-between",gap:8,fontSize:12.5,padding:"3px 0"}}><span style={{overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{p.nombre}</span><span style={{flex:"none",color:"var(--text2)",fontWeight:700}}>{H(m.motivo)}</span></div>)}
         </>}
-        <div style={{marginTop:14}}>{resPag===0?<Btns cancelLabel="Cerrar" onCancel={()=>setModal(null)} onSave={()=>setResPag(1)} saveLabel="Cartas →"/>:<Btns cancelLabel="← Juegos" onCancel={()=>setResPag(0)} onSave={()=>setModal(null)} saveLabel="Entendido"/>}</div>
+        <div style={{marginTop:14}}>{resPag===0?<Btns cancelLabel="Cerrar" onCancel={()=>setModal(null)} onSave={()=>setResPag(1)} saveLabel="Zapatillas →"/>:resPag===1?<Btns cancelLabel="← Juegos" onCancel={()=>setResPag(0)} onSave={()=>setResPag(2)} saveLabel="Cartas →"/>:<Btns cancelLabel="← Zapatillas" onCancel={()=>setResPag(1)} onSave={()=>setModal(null)} saveLabel="Entendido"/>}</div>
       </Sheet>}
 
       {modal==="ventaCfg"&&<Sheet onClose={()=>setModal(null)} title="Cálculo de venta">
