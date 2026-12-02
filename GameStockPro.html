@@ -556,6 +556,12 @@ function reducer(state,action){
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
     }
+    case "AJUSTES_0212A":{
+      // Juan: compra otra Ocarina of Time electrica HORI en Carrefour el 02/12/2026, 51,98 puesta en casa. Pedido pendiente de llegar
+      const r={...EMPTY_R,id:1764300000001,nombre:"Ocarina of Time eléctrica (HORI) – Switch 2",plataforma:"Switch 2",lanzamiento:"2026-11-27",tienda:"Carrefour",urlTienda:"https://www.carrefour.es",precioReserva:51.98,unidades:1,costeTotal:51.98,costePendiente:0,precioFinal:51.98,notas:"Merchandising. Compra Carrefour 02/12/2026, 51,98 puesta en casa (pagada)"};
+      const reservas=(state.reservas||[]).some(x=>x.id===r.id)?state.reservas:[...(state.reservas||[]),r];
+      next={...state,reservas,flags:{...(state.flags||{}),ajustes0212a:true}};break;
+    }
     case "AJUSTES_3011C":{
       // 30/11/2026: el resumen de esta semana salio antes de aplicar los vendidos nuevos y sin "lo que mas sube/baja"; se vuelve a mostrar una vez
       next={...state,resumenVisto:null,flags:{...(state.flags||{}),ajustes3011c:true}};break;
@@ -2334,6 +2340,7 @@ function App(){
     if(!f.ajustes3011a){dispatch({type:"AJUSTES_3011A"});setTimeout(()=>subirNube(),31000);}
     if(!f.ajustes3011b){dispatch({type:"AJUSTES_3011B"});setTimeout(()=>subirNube(),32000);}
     if(!f.ajustes3011c){dispatch({type:"AJUSTES_3011C"});setTimeout(()=>subirNube(),33000);}
+    if(!f.ajustes0212a){dispatch({type:"AJUSTES_0212A"});setTimeout(()=>subirNube(),34000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
