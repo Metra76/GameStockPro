@@ -556,6 +556,13 @@ function reducer(state,action){
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
     }
+    case "AJUSTES_0312D":{
+      // Juan: compra en Carrefour (03/12/2026) Pokemon Caja Elite 30 Aniversario, 59,95 (envio gratis). Ya pagada
+      const ts=new Date().toISOString().split("T")[0];
+      const n={...EMPTY_P,id:1764400000003,nombre:"Pokémon – Caja Elite 30 Aniversario – ES",categoria:"Cartas",condicion:"Precintado",edicion:"Estándar",region:"ES",stock:1,precioCompra:59.95,valorMercado:59.95,valorFuente:"manual",valorFecha:ts,fechaCompra:"2026-12-03",ebayData:null,priceHistory:[],sku:"",notas:"Carrefour 03/12/2026, 59,95 (envío gratis)"};
+      const products=state.products.some(p=>p.id===n.id)?state.products:[...state.products,n];
+      next={...state,products,flags:{...(state.flags||{}),ajustes0312d:true}};break;
+    }
     case "AJUSTES_0312C":{
       // Juan: la ocarina HORI de Carrefour (02/12/2026, 51,98 puesta en casa) es compra ya pagada, no reserva: se quita de reservas y va al stock
       const ts=new Date().toISOString().split("T")[0];
@@ -2364,6 +2371,7 @@ function App(){
     if(!f.ajustes3011c){dispatch({type:"AJUSTES_3011C"});setTimeout(()=>subirNube(),33000);}
     if(!f.ajustes0312b){dispatch({type:"AJUSTES_0312B"});setTimeout(()=>subirNube(),35000);}
     if(!f.ajustes0312c){dispatch({type:"AJUSTES_0312C"});setTimeout(()=>subirNube(),36000);}
+    if(!f.ajustes0312d){dispatch({type:"AJUSTES_0312D"});setTimeout(()=>subirNube(),37000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
