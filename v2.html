@@ -556,6 +556,12 @@ function reducer(state,action){
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
     }
+    case "AJUSTES_0312A":{
+      // Juan: compra en Carrefour (pedido 77311683, 03/12/2026) caja Pokemon lote 6 sobres 30 aniversario, 34,99 + 4,90 envio = 39,89. Entrega viernes 11/12/2026
+      const r={...EMPTY_R,id:1764400000001,nombre:"Pokémon – Caja lote 6 sobres 30 Aniversario",plataforma:"Cartas",lanzamiento:"2026-12-11",tienda:"Carrefour",urlTienda:"https://www.carrefour.es",precioReserva:39.89,unidades:1,costeTotal:39.89,costePendiente:0,precioFinal:39.89,notas:"Pedido Carrefour 77311683 (03/12/2026). 34,99 + 4,90 envío = 39,89, pagado con PayPal. Entrega viernes 11/12/2026"};
+      const reservas=(state.reservas||[]).some(x=>x.id===r.id)?state.reservas:[...(state.reservas||[]),r];
+      next={...state,reservas,flags:{...(state.flags||{}),ajustes0312a:true}};break;
+    }
     case "AJUSTES_0212A":{
       // Juan: compra otra Ocarina of Time electrica HORI en Carrefour el 02/12/2026, 51,98 puesta en casa. Pedido pendiente de llegar
       const r={...EMPTY_R,id:1764300000001,nombre:"Ocarina of Time eléctrica (HORI) – Switch 2",plataforma:"Switch 2",lanzamiento:"2026-11-27",tienda:"Carrefour",urlTienda:"https://www.carrefour.es",precioReserva:51.98,unidades:1,costeTotal:51.98,costePendiente:0,precioFinal:51.98,notas:"Merchandising. Compra Carrefour 02/12/2026, 51,98 puesta en casa (pagada)"};
@@ -2341,6 +2347,7 @@ function App(){
     if(!f.ajustes3011b){dispatch({type:"AJUSTES_3011B"});setTimeout(()=>subirNube(),32000);}
     if(!f.ajustes3011c){dispatch({type:"AJUSTES_3011C"});setTimeout(()=>subirNube(),33000);}
     if(!f.ajustes0212a){dispatch({type:"AJUSTES_0212A"});setTimeout(()=>subirNube(),34000);}
+    if(!f.ajustes0312a){dispatch({type:"AJUSTES_0312A"});setTimeout(()=>subirNube(),35000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
