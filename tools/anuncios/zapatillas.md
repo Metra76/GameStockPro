@@ -93,3 +93,16 @@ Talla / Size: EU [EU] · US [US] · UK [UK]</p>
 ```
 
 Lote aparte (sin anuncio individual): Jordan 4 Thunder, Year of the Rabbit, Team Red, NAS, Reverse Panda, World Champ, AJ1 Mid Reverse Bred, AJ1 Mid Sport Blue, SB Mahogany, SB Asparagus, AF1 404 Racer Blue, Foam Runner ×3, Yeezy Slides ×3, Max Aura, AF1 Shadow, Nano X.
+
+---
+
+## 12. Lote Yeezy (6 pares) — 649 €
+Título: Lote 6 Adidas Yeezy Foam Runner Onyx x3 + Yeezy Slide x3 Nuevos con caja
+Contenido:
+- Yeezy Foam Runner Onyx ×3 (2 de US 10 y 1 de US 11; confirmar EU en la caja)
+- Yeezy Slide Slate Marine ID2349 — US 10 / EU 44.5
+- Yeezy Slide Slate Grey ID2350 — US 10 / EU 44.5
+- Yeezy Slide Salt ID5480 — US 11 / EU 46
+Valor por separado (vendidas eBay): Foam Runner ~103 c/u, Slate Marine ~95, Slate Grey ~89, Salt ~72 → ~565 €. Coste 480 €.
+Envío: España 50 € · resto del mundo a cotizar (6 cajas, ~6 kg, no entra en la tarifa de 100 €)
+En la descripción: "Si te interesa algún par suelto, consúltame." / "Single pairs available on request."
