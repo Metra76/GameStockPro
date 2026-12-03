@@ -557,6 +557,27 @@ function reducer(state,action){
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
     }
+    case "AJUSTES_0312H":{
+      // 03/12/2026: nombres, tallas y SKU de zapatillas confirmados con las etiquetas de las cajas que mando Juan (sin tocar valores)
+      const N={
+        308:["Nike LDWaffle/SF sacai x Fragment – Light Smoke Grey T44","DH2684-001"],
+        309:["Nike Kobe VI Protro Grinch – Verde T44","CW2190-300"],
+        310:["Nike SB Dunk Low Concepts Orange Lobster T45","FD8776-800"],
+        312:["Nike Air Force 1 Low 404 – Racer Blue T45","HJ1060-400"],
+        313:["Nike Dunk Low Off-White Lot 34 T44","DJ0950-102"],
+        314:["Nike SB Dunk Low Pro – Asparagus T45","HF8022-300"],
+        315:["Reebok Nano X – Horizon Blue T44","H04708"],
+        317:["Nike Wmns AF1 Shadow – Pink Foam T41","CV3020-600"],
+        318:["Jordan Max Aura – Black/Gym Red T45","AQ9084-023"],
+        323:["Nike Air Jordan 1 Mid – Wolf Grey/Sport Blue T44.5","554724-025"],
+        331:["Adidas Yeezy Slide – Slate Marine T44.5","ID2349"],
+        332:["Adidas Yeezy Slide – Salt T46","ID5480"],
+        334:["Jordan 4 SE Black Canvas T45","DH7138-006"],
+        335:["Jordan 4 White Thunder T45","FQ8138-001"],
+        336:["Jordan 4 Wmns Frozen Moments T44","AQ9129-001"]};
+      const products=state.products.map(p=>N[p.id]?{...p,nombre:N[p.id][0],sku:N[p.id][1]}:p);
+      next={...state,products,flags:{...(state.flags||{}),ajustes0312h:true}};break;
+    }
     case "AJUSTES_0312G":{
       // Juan: las Kobe VI Grinch son T44 (US 10), no T45. Vendidas nuevas en US 10: 627, 600, 595, 581 -> 595
       const ts=new Date().toISOString().split("T")[0];
@@ -2402,6 +2423,7 @@ function App(){
     if(!f.ajustes0312e){dispatch({type:"AJUSTES_0312E"});setTimeout(()=>subirNube(),38000);}
     if(!f.ajustes0312f){dispatch({type:"AJUSTES_0312F"});setTimeout(()=>subirNube(),39000);}
     if(!f.ajustes0312g){dispatch({type:"AJUSTES_0312G"});setTimeout(()=>subirNube(),40000);}
+    if(!f.ajustes0312h){dispatch({type:"AJUSTES_0312H"});setTimeout(()=>subirNube(),41000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
