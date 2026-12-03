@@ -330,6 +330,7 @@ const FUENTE=p=>{
   if(p.valorFuente==="ebay-vendidos-es") return {t:`eBay vendidos${p.valorVentas?` · ${p.valorVentas} ventas`:""}${p.valorRegion==="PAL"?" · PAL":" · región mixta"}`,c:"var(--green)"};
   if(p.valorFuente==="ebay-usado") return {t:"precio de usado",c:"var(--yellow)"};
   if(p.valorFuente==="stockx") return {t:"StockX · media 3 meses",c:"var(--green)"};
+  if(p.valorFuente==="ebay-vendidos") return {t:"eBay vendidos · nuevas, talla cercana",c:"var(--green)"};
   return {t:"puesto a mano",c:"var(--text3)"};
 };
 const today=new Date().toISOString().split("T")[0];
@@ -516,7 +517,7 @@ function reducer(state,action){
       const ts=new Date().toISOString().split("T")[0];
       const products=state.products.map(p=>{
         if(p.id!==id) return p;
-        if(["ebay-vendidos-es","manual","stockx"].includes(p.valorFuente)||!(ebayData.mediana>0)) return {...p,ebayData};
+        if(["ebay-vendidos-es","ebay-vendidos","manual","stockx"].includes(p.valorFuente)||!(ebayData.mediana>0)) return {...p,ebayData};
         const est=Math.round(ebayData.mediana*FACTOR_VENDIDO*100)/100;
         const ph=[...(p.priceHistory||[])];const last=ph[ph.length-1];
         if(!last||last.date!==ts) ph.push({date:ts,price:est}); else ph[ph.length-1]={date:ts,price:est};
@@ -533,7 +534,7 @@ function reducer(state,action){
       const corr={};
       const products=state.products.map(p=>{
         const it=m[p.id];if(!it||!(it.valor>0)) return p;
-        if(["manual","stockx"].includes(p.valorFuente)) return p;
+        if(["manual","stockx","ebay-vendidos"].includes(p.valorFuente)) return p;
         if(p.valorFuente==="ebay-vendidos-es"&&(p.valorFecha||"")>=it.fecha&&p.valorMercado===it.valor&&(p.valorRegion||"mixta")===(it.region||"mixta")) return p;
         if(p.valorFuente!=="ebay-vendidos-es"){const k=seccionDe(p.categoria);corr[k]=(corr[k]||0)+(it.valor-(p.valorMercado||p.precioCompra||0))*(p.stock||0);}
         const ph=[...(p.priceHistory||[])];const last=ph[ph.length-1];
@@ -555,6 +556,18 @@ function reducer(state,action){
         1763100000001:"https://tcgplayer-cdn.tcgplayer.com/product/218791_in_1000x1000.jpg"};
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
+    }
+    case "AJUSTES_0312F":{
+      // 03/12/2026: repaso de zapatillas por vendidos reales de eBay (nuevas, talla cercana, ultimos 2-3 meses). Se guarda el valor anterior en el historial para el resumen semanal
+      const ts=new Date().toISOString().split("T")[0];
+      const V={322:220,335:320,334:240,336:270,333:285,309:600,313:230,310:420,308:230,328:103,329:103,330:103,331:95,332:72};
+      const products=state.products.map(p=>{
+        if(!(p.id in V)) return p;
+        let ph=[...(p.priceHistory||[])];
+        if(!ph.length&&(p.valorMercado||0)>0) ph.push({date:p.valorFecha&&p.valorFecha<ts?p.valorFecha:"2026-10-19",price:p.valorMercado});
+        ph=ph.filter(e=>e.date!==ts);ph.push({date:ts,price:V[p.id]});
+        return {...p,valorMercado:V[p.id],valorFuente:"ebay-vendidos",valorFecha:ts,priceHistory:ph};});
+      next={...state,products,flags:{...(state.flags||{}),ajustes0312f:true}};break;
     }
     case "AJUSTES_0312E":{
       // Juan: compra otra caja Pokemon lote 6 sobres 30 aniversario en Carrefour (03/12/2026). Precio supuesto igual que la primera: 34,99 + 4,90 envio = 39,89
@@ -2061,7 +2074,7 @@ function App(){
       const data=await r.json();
       const rf=refinarPrecio(product,data);
       dispatch({type:"UPDATE_EBAY",payload:{id:product.id,soloSubir:soloSubir===true,ebayData:{...rf,fetchedAt:new Date().toISOString()}}});
-      if(soloSubir!==true) showToast(rf.mediana>0?(["ebay-vendidos-es","manual","stockx"].includes(product.valorFuente)?"Valor de ventas reales: no se toca":`Estimado: ${fmt(Math.round(rf.mediana*FACTOR_VENDIDO*100)/100)} €`):"Sin anuncios que encajen");
+      if(soloSubir!==true) showToast(rf.mediana>0?(["ebay-vendidos-es","ebay-vendidos","manual","stockx"].includes(product.valorFuente)?"Valor de ventas reales: no se toca":`Estimado: ${fmt(Math.round(rf.mediana*FACTOR_VENDIDO*100)/100)} €`):"Sin anuncios que encajen");
     }catch(e){showToast("Error al obtener precio eBay","var(--red)");}
     finally{setLoadingEbay(null);}
   },[]);
@@ -2095,7 +2108,7 @@ function App(){
     // En la pasada semanal automatica no se tocan los valores puestos a mano, de vendidos ni de StockX,
     // y se salta lo ya actualizado esta semana (por si la pasada anterior se corto)
     const lista=stateRef.current.products.filter(p=>p.stock>0&&seccionDe(p.categoria)===S0&&
-      !(auto===true&&(["ebay-vendidos-es","manual","stockx"].includes(p.valorFuente)||(p.ebayData?.fetchedAt&&new Date(p.ebayData.fetchedAt).getTime()>hace6))));
+      !(auto===true&&(["ebay-vendidos-es","ebay-vendidos","manual","stockx"].includes(p.valorFuente)||(p.ebayData?.fetchedAt&&new Date(p.ebayData.fetchedAt).getTime()>hace6))));
     if(!lista.length){if(auto!==true) showToast("No hay productos con stock");return true;}
     setUpdateProgress({current:0,total:lista.length});
     let subidos=0,igual=0,sinDatos=0;
@@ -2378,6 +2391,7 @@ function App(){
     if(!f.ajustes0312c){dispatch({type:"AJUSTES_0312C"});setTimeout(()=>subirNube(),36000);}
     if(!f.ajustes0312d){dispatch({type:"AJUSTES_0312D"});setTimeout(()=>subirNube(),37000);}
     if(!f.ajustes0312e){dispatch({type:"AJUSTES_0312E"});setTimeout(()=>subirNube(),38000);}
+    if(!f.ajustes0312f){dispatch({type:"AJUSTES_0312F"});setTimeout(()=>subirNube(),39000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
