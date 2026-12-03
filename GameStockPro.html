@@ -556,6 +556,14 @@ function reducer(state,action){
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
     }
+    case "AJUSTES_0312B":{
+      // Juan: la caja Pokemon 30 aniversario no es reserva, es compra ya pagada (Carrefour 77311683, 03/12/2026, 39,89 con envio): se quita de reservas y va al stock
+      const ts=new Date().toISOString().split("T")[0];
+      const n={...EMPTY_P,id:1764400000002,nombre:"Pokémon – Caja lote 6 sobres 30 Aniversario – ES",categoria:"Cartas",condicion:"Precintado",edicion:"Estándar",region:"ES",stock:1,precioCompra:39.89,valorMercado:39.89,valorFuente:"manual",valorFecha:ts,fechaCompra:"2026-12-03",ebayData:null,priceHistory:[],sku:"",notas:"Carrefour pedido 77311683 (03/12/2026). 34,99 + 4,90 envío = 39,89, pagado con PayPal"};
+      const products=state.products.some(p=>p.id===n.id)?state.products:[...state.products,n];
+      const reservas=(state.reservas||[]).filter(r=>r.id!==1764400000001);
+      next={...state,products,reservas,flags:{...(state.flags||{}),ajustes0312a:true,ajustes0312b:true}};break;
+    }
     case "AJUSTES_0312A":{
       // Juan: compra en Carrefour (pedido 77311683, 03/12/2026) caja Pokemon lote 6 sobres 30 aniversario, 34,99 + 4,90 envio = 39,89. Entrega viernes 11/12/2026
       const r={...EMPTY_R,id:1764400000001,nombre:"Pokémon – Caja lote 6 sobres 30 Aniversario",plataforma:"Cartas",lanzamiento:"2026-12-11",tienda:"Carrefour",urlTienda:"https://www.carrefour.es",precioReserva:39.89,unidades:1,costeTotal:39.89,costePendiente:0,precioFinal:39.89,notas:"Pedido Carrefour 77311683 (03/12/2026). 34,99 + 4,90 envío = 39,89, pagado con PayPal. Entrega viernes 11/12/2026"};
@@ -2347,7 +2355,7 @@ function App(){
     if(!f.ajustes3011b){dispatch({type:"AJUSTES_3011B"});setTimeout(()=>subirNube(),32000);}
     if(!f.ajustes3011c){dispatch({type:"AJUSTES_3011C"});setTimeout(()=>subirNube(),33000);}
     if(!f.ajustes0212a){dispatch({type:"AJUSTES_0212A"});setTimeout(()=>subirNube(),34000);}
-    if(!f.ajustes0312a){dispatch({type:"AJUSTES_0312A"});setTimeout(()=>subirNube(),35000);}
+    if(!f.ajustes0312b){dispatch({type:"AJUSTES_0312B"});setTimeout(()=>subirNube(),35000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
