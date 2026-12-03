@@ -11,11 +11,11 @@ Comunes a todos:
 - Devoluciones: las mismas que tus otros anuncios
 - 1 unidad por anuncio
 
-Precios subidos por Juan (03/12): Grinch 799, resto +20 %. Precio de referencia = vendidas en eBay (nuevas, talla cercana), noviembre-diciembre 2026.
+REGLA DE PRECIO (Juan, 03/12): precio + envío algo por debajo de lo que paga el comprador en StockX en esa talla (subtotal con comisiones), sin mirar las vendidas de eBay. Grinch: StockX 929 € total → 869 + 50 = 919. Resto: provisional +20 % hasta tener su StockX. Precio de referencia = vendidas en eBay (nuevas, talla cercana), noviembre-diciembre 2026.
 
 ---
 
-## 1. Kobe 6 Protro Grinch — 799 €
+## 1. Kobe 6 Protro Grinch — 869 €
 Título: Nike Kobe 6 Protro Grinch CW2190-300 EU 44 US 10 Nuevas DS con caja
 Específicos: Marca Nike · Modelo Kobe 6 Protro · Línea de producto Kobe · Color Verde · Talla EU 44 / US 10 / UK 9 · Referencia CW2190-300 · Año 2020
 Referencia vendidas US 10: 581–627 €. Ninguna en venta en talla 44.
