@@ -557,6 +557,34 @@ function reducer(state,action){
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
     }
+    case "AJUSTES_0312I":{
+      // 03/12/2026: zapatillas cuadradas con las cajas (Juan: "Eso es"). Renombres, valores por vendidos eBay donde hay datos, Black Canvas repetida fuera y 4 pares que faltaban
+      const ts=new Date().toISOString().split("T")[0];
+      const R={
+        325:["Nike SB Dunk Low Run The Jewels T45","DO9404-400",155],
+        311:["Nike SB Dunk Low Pro QS Mahogany T45","FZ1289-200",null],
+        319:["Nike SB Dunk Low Pro PRM T40","FZ3129-200",null],
+        320:["Nike Dunk Low Retro Team Red T44","DD1391-601",null],
+        321:["Nike Dunk Low QS LeBron Fruity Pebbles T45","DH8009-600",130],
+        324:["Nike Dunk Low Retro PRM Year of the Rabbit T45","FD4203-161",130],
+        316:["Nike Dunk Low Retro NAS – Black/White T44","FD6923-001",null],
+        326:["Nike Air Jordan 1 Mid Reverse Bred T44.5","554724-660",95]};
+      let products=state.products.map(p=>{
+        const r=R[p.id];if(!r) return p;
+        const n={...p,nombre:r[0],sku:r[1]};
+        if(r[2]){let ph=[...(p.priceHistory||[])];if(!ph.length&&(p.valorMercado||0)>0) ph.push({date:p.valorFecha&&p.valorFecha<ts?p.valorFecha:"2026-10-19",price:p.valorMercado});ph=ph.filter(e=>e.date!==ts);ph.push({date:ts,price:r[2]});Object.assign(n,{valorMercado:r[2],valorFuente:"ebay-vendidos",valorFecha:ts,priceHistory:ph});}
+        return n;});
+      const usada=(state.movements||[]).some(m=>m.productoId===327);
+      products=usada?products.map(p=>p.id===327?{...p,stock:0,notas:(p.notas||"")+" · Repetida de la Black Canvas (03/12/2026)"}:p):products.filter(p=>p.id!==327);
+      const base={...EMPTY_P,categoria:"Zapatillas",condicion:"Nuevo",edicion:"Estándar",stock:1,valorFuente:"ebay-vendidos",valorFecha:ts,ebayData:null};
+      const nuevos=[
+        {...base,id:1764500000001,nombre:"Nike SB Dunk Low Pro QS Neckface T45",sku:"DQ4488-001",precioCompra:130,valorMercado:250,priceHistory:[{date:ts,price:250}]},
+        {...base,id:1764500000002,nombre:"Nike Dunk Low Retro Reverse Panda T45",sku:"DJ6188-002",precioCompra:110,valorMercado:75,priceHistory:[{date:ts,price:75}]},
+        {...base,id:1764500000003,nombre:"Nike Dunk Low Retro SE World Champ T45",sku:"DR9511-100",precioCompra:130,valorMercado:70,priceHistory:[{date:ts,price:70}]},
+        {...base,id:1764500000004,nombre:"Adidas Yeezy Slide – Slate Grey T44.5",sku:"ID2350",precioCompra:70,valorMercado:89,priceHistory:[{date:ts,price:89}]},
+      ].filter(n=>!products.some(p=>p.id===n.id));
+      next={...state,products:[...products,...nuevos],flags:{...(state.flags||{}),ajustes0312i:true}};break;
+    }
     case "AJUSTES_0312H":{
       // 03/12/2026: nombres, tallas y SKU de zapatillas confirmados con las etiquetas de las cajas que mando Juan (sin tocar valores)
       const N={
@@ -2424,6 +2452,7 @@ function App(){
     if(!f.ajustes0312f){dispatch({type:"AJUSTES_0312F"});setTimeout(()=>subirNube(),39000);}
     if(!f.ajustes0312g){dispatch({type:"AJUSTES_0312G"});setTimeout(()=>subirNube(),40000);}
     if(!f.ajustes0312h){dispatch({type:"AJUSTES_0312H"});setTimeout(()=>subirNube(),41000);}
+    if(!f.ajustes0312i){dispatch({type:"AJUSTES_0312I"});setTimeout(()=>subirNube(),42000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
