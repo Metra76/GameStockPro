@@ -557,6 +557,12 @@ function reducer(state,action){
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
     }
+    case "AJUSTES_0312J":{
+      // Juan: las SB Dunk talla 40 (FZ3129-200) se las quedo su mujer: fuera del stock
+      const usada=(state.movements||[]).some(m=>m.productoId===319);
+      const products=usada?state.products.map(p=>p.id===319?{...p,stock:0,notas:(p.notas||"")+" · Se las quedó su mujer (03/12/2026)"}:p):state.products.filter(p=>p.id!==319);
+      next={...state,products,flags:{...(state.flags||{}),ajustes0312j:true}};break;
+    }
     case "AJUSTES_0312I":{
       // 03/12/2026: zapatillas cuadradas con las cajas (Juan: "Eso es"). Renombres, valores por vendidos eBay donde hay datos, Black Canvas repetida fuera y 4 pares que faltaban
       const ts=new Date().toISOString().split("T")[0];
@@ -2453,6 +2459,7 @@ function App(){
     if(!f.ajustes0312g){dispatch({type:"AJUSTES_0312G"});setTimeout(()=>subirNube(),40000);}
     if(!f.ajustes0312h){dispatch({type:"AJUSTES_0312H"});setTimeout(()=>subirNube(),41000);}
     if(!f.ajustes0312i){dispatch({type:"AJUSTES_0312I"});setTimeout(()=>subirNube(),42000);}
+    if(!f.ajustes0312j){dispatch({type:"AJUSTES_0312J"});setTimeout(()=>subirNube(),43000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
