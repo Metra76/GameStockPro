@@ -557,6 +557,15 @@ function reducer(state,action){
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
     }
+    case "AJUSTES_0312G":{
+      // Juan: las Kobe VI Grinch son T44 (US 10), no T45. Vendidas nuevas en US 10: 627, 600, 595, 581 -> 595
+      const ts=new Date().toISOString().split("T")[0];
+      const products=state.products.map(p=>{
+        if(p.id!==309) return p;
+        const ph=[...(p.priceHistory||[])].filter(e=>e.date!==ts);ph.push({date:ts,price:595});
+        return {...p,nombre:"Nike Kobe VI Protro Grinch – Verde T44",valorMercado:595,valorFuente:"ebay-vendidos",valorFecha:ts,priceHistory:ph};});
+      next={...state,products,flags:{...(state.flags||{}),ajustes0312g:true}};break;
+    }
     case "AJUSTES_0312F":{
       // 03/12/2026: repaso de zapatillas por vendidos reales de eBay (nuevas, talla cercana, ultimos 2-3 meses). Se guarda el valor anterior en el historial para el resumen semanal
       const ts=new Date().toISOString().split("T")[0];
@@ -2392,6 +2401,7 @@ function App(){
     if(!f.ajustes0312d){dispatch({type:"AJUSTES_0312D"});setTimeout(()=>subirNube(),37000);}
     if(!f.ajustes0312e){dispatch({type:"AJUSTES_0312E"});setTimeout(()=>subirNube(),38000);}
     if(!f.ajustes0312f){dispatch({type:"AJUSTES_0312F"});setTimeout(()=>subirNube(),39000);}
+    if(!f.ajustes0312g){dispatch({type:"AJUSTES_0312G"});setTimeout(()=>subirNube(),40000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
