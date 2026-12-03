@@ -556,6 +556,11 @@ function reducer(state,action){
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
     }
+    case "AJUSTES_0312E":{
+      // Juan: compra otra caja Pokemon lote 6 sobres 30 aniversario en Carrefour (03/12/2026). Precio supuesto igual que la primera: 34,99 + 4,90 envio = 39,89
+      const products=state.products.map(p=>p.id===1764400000002?{...p,stock:(p.stock||0)+1,precioCompra:Math.round(((p.precioCompra||0)*(p.stock||0)+39.89)/((p.stock||0)+1)*100)/100,notas:(p.notas||"")+" · +1 Carrefour 39,89 (03/12/2026)"}:p);
+      next={...state,products,flags:{...(state.flags||{}),ajustes0312e:true}};break;
+    }
     case "AJUSTES_0312D":{
       // Juan: compra en Carrefour (03/12/2026) Pokemon Caja Elite 30 Aniversario, 59,95 (envio gratis). Ya pagada
       const ts=new Date().toISOString().split("T")[0];
@@ -2372,6 +2377,7 @@ function App(){
     if(!f.ajustes0312b){dispatch({type:"AJUSTES_0312B"});setTimeout(()=>subirNube(),35000);}
     if(!f.ajustes0312c){dispatch({type:"AJUSTES_0312C"});setTimeout(()=>subirNube(),36000);}
     if(!f.ajustes0312d){dispatch({type:"AJUSTES_0312D"});setTimeout(()=>subirNube(),37000);}
+    if(!f.ajustes0312e){dispatch({type:"AJUSTES_0312E"});setTimeout(()=>subirNube(),38000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
