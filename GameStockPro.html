@@ -556,6 +556,14 @@ function reducer(state,action){
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
     }
+    case "AJUSTES_0312C":{
+      // Juan: la ocarina HORI de Carrefour (02/12/2026, 51,98 puesta en casa) es compra ya pagada, no reserva: se quita de reservas y va al stock
+      const ts=new Date().toISOString().split("T")[0];
+      const n={...EMPTY_P,id:1764300000002,nombre:"Ocarina of Time eléctrica (HORI) – Switch 2",categoria:"Coleccionismo",condicion:"Precintado",edicion:"Estándar",region:"ES",stock:1,precioCompra:51.98,valorMercado:51.98,valorFuente:"manual",valorFecha:ts,fechaCompra:"2026-12-02",ebayData:null,priceHistory:[],sku:"",notas:"Merchandising. Carrefour 02/12/2026, 51,98 puesta en casa. Para vender (anuncio a 129)"};
+      const products=state.products.some(p=>p.id===n.id)?state.products:[...state.products,n];
+      const reservas=(state.reservas||[]).filter(r=>r.id!==1764300000001);
+      next={...state,products,reservas,flags:{...(state.flags||{}),ajustes0212a:true,ajustes0312c:true}};break;
+    }
     case "AJUSTES_0312B":{
       // Juan: la caja Pokemon 30 aniversario no es reserva, es compra ya pagada (Carrefour 77311683, 03/12/2026, 39,89 con envio): se quita de reservas y va al stock
       const ts=new Date().toISOString().split("T")[0];
@@ -2354,8 +2362,8 @@ function App(){
     if(!f.ajustes3011a){dispatch({type:"AJUSTES_3011A"});setTimeout(()=>subirNube(),31000);}
     if(!f.ajustes3011b){dispatch({type:"AJUSTES_3011B"});setTimeout(()=>subirNube(),32000);}
     if(!f.ajustes3011c){dispatch({type:"AJUSTES_3011C"});setTimeout(()=>subirNube(),33000);}
-    if(!f.ajustes0212a){dispatch({type:"AJUSTES_0212A"});setTimeout(()=>subirNube(),34000);}
     if(!f.ajustes0312b){dispatch({type:"AJUSTES_0312B"});setTimeout(()=>subirNube(),35000);}
+    if(!f.ajustes0312c){dispatch({type:"AJUSTES_0312C"});setTimeout(()=>subirNube(),36000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
