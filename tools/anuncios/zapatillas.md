@@ -11,7 +11,7 @@ Comunes a todos:
 - Devoluciones: las mismas que tus otros anuncios
 - 1 unidad por anuncio
 
-REGLA DE PRECIO (Juan, 03/12): precio + envío algo por debajo de lo que paga el comprador en StockX en esa talla (subtotal con comisiones), sin mirar las vendidas de eBay. Grinch: StockX 929 € total → 869 + 50 = 919. Resto: provisional +20 % hasta tener su StockX. Precio de referencia = vendidas en eBay (nuevas, talla cercana), noviembre-diciembre 2026.
+REGLA DE PRECIO (Juan, 03/12): precio + envío algo por debajo de lo que paga el comprador en StockX en esa talla (subtotal con comisiones), sin mirar las vendidas de eBay. Grinch: StockX 929 € total → 869 + 50 = 919. Resto (03/12, StockX que pasó Juan: Lobster 400, White Thunder 415, Gamma 291, Frozen 330, Neckface 265, sacai 469, Lot 34 475, Black Canvas 270, RTJ 258, Fruity Pebbles 152): las que estaban por debajo se suben a ese precio; las que estaban por encima se dejan. Precio de referencia = vendidas en eBay (nuevas, talla cercana), noviembre-diciembre 2026.
 
 ---
 
@@ -40,12 +40,12 @@ Título: Nike Air Jordan 4 Retro Frozen Moments AQ9129-001 EU 44 W 11.5 / M 10 N
 Específicos: Marca Jordan · Modelo Air Jordan 4 · Departamento Mujer (vale para hombre US 10) · Color Gris · Talla EU 44 / W 11.5 / M 10 · Referencia AQ9129-001
 Referencia: 230–370 €.
 
-## 6. sacai x Fragment Nike LDWaffle Light Smoke Grey — 349 €
+## 6. sacai x Fragment Nike LDWaffle Light Smoke Grey — 469 €
 Título: Nike LDWaffle sacai x Fragment Light Smoke Grey DH2684-001 EU 44 US 10 Nuevas DS
 Específicos: Marca Nike · Modelo LDWaffle · Colaboración sacai / Fragment · Color Gris · Talla EU 44 / US 10 / UK 9 · Referencia DH2684-001
 Referencia: 231 € de media, hasta 336 €.
 
-## 7. Off-White x Nike Dunk Low Lot 34 — 349 €
+## 7. Off-White x Nike Dunk Low Lot 34 — 469 €
 Título: Nike Dunk Low Off-White Lot 34 of 50 DJ0950-102 EU 44 US 10 Nuevas DS
 Específicos: Marca Nike · Modelo Dunk Low · Colaboración Off-White · Color Blanco roto/Gris · Talla EU 44 / US 10 / UK 9 · Referencia DJ0950-102
 Referencia Lot 34: 175–250 €; otros lotes hasta 318 €.
@@ -60,7 +60,7 @@ Título: Nike Air Jordan 4 Retro SE Black Canvas DH7138-006 EU 45 US 11 Nuevas D
 Específicos: Marca Jordan · Modelo Air Jordan 4 · Color Negro/Gris · Talla EU 45 / US 11 / UK 10 · Referencia DH7138-006
 Referencia: 210–316 €.
 
-## 10. Run The Jewels x Nike SB Dunk Low — 229 €
+## 10. Run The Jewels x Nike SB Dunk Low — 249 €
 Título: Nike SB Dunk Low Run The Jewels 4/20 DO9404-400 EU 45 US 11 Nuevas DS
 Específicos: Marca Nike · Modelo SB Dunk Low · Colaboración Run The Jewels · Color Azul/Rosa · Talla EU 45 / US 11 / UK 10 · Referencia DO9404-400
 Referencia: 156 € de media, hasta 180 €.
