@@ -6,66 +6,66 @@ Comunes a todos:
 - Categoría: Ropa, calzado y complementos > Calzado de hombre > Zapatillas deportivas
 - Estado: Nuevo con caja
 - Formato: Cómpralo ya + ofertas activadas (sin aceptar ni rechazar automáticamente)
-- Envío: España 20 € · resto del mundo 100 € (caja de zapatillas = paquete grande)
+- Envío: España 50 € · resto del mundo 100 € (caja de zapatillas = paquete grande)
 - Plazo de envío: 1 día laborable
 - Devoluciones: las mismas que tus otros anuncios
 - 1 unidad por anuncio
 
-Precio de referencia = vendidas en eBay (nuevas, talla cercana), noviembre-diciembre 2026.
+Precios subidos por Juan (03/12): Grinch 799, resto +20 %. Precio de referencia = vendidas en eBay (nuevas, talla cercana), noviembre-diciembre 2026.
 
 ---
 
-## 1. Kobe 6 Protro Grinch — 649 €
+## 1. Kobe 6 Protro Grinch — 799 €
 Título: Nike Kobe 6 Protro Grinch CW2190-300 EU 44 US 10 Nuevas DS con caja
 Específicos: Marca Nike · Modelo Kobe 6 Protro · Línea de producto Kobe · Color Verde · Talla EU 44 / US 10 / UK 9 · Referencia CW2190-300 · Año 2020
 Referencia vendidas US 10: 581–627 €. Ninguna en venta en talla 44.
 
-## 2. Concepts x Nike SB Dunk Low Orange Lobster — 549 €
+## 2. Concepts x Nike SB Dunk Low Orange Lobster — 659 €
 Título: Nike SB Dunk Low Concepts Orange Lobster FD8776-800 EU 45 US 11 Nuevas DS
 Específicos: Marca Nike · Modelo SB Dunk Low · Colaboración Concepts · Color Naranja · Talla EU 45 / US 11 / UK 10 · Referencia FD8776-800 · Año 2023
 Referencia: 410 € de media, 554 € en tallas cercanas.
 
-## 3. Jordan 4 White Thunder — 369 €
+## 3. Jordan 4 White Thunder — 439 €
 Título: Nike Air Jordan 4 Retro White Thunder FQ8138-001 EU 45 US 11 Nuevas DS
 Específicos: Marca Jordan · Modelo Air Jordan 4 · Color Negro/Blanco · Talla EU 45 / US 11 / UK 10 · Referencia FQ8138-001
 Referencia talla cercana: 332 €.
 
-## 4. Jordan 11 Gamma Blue 2025 — 329 €
+## 4. Jordan 11 Gamma Blue 2025 — 399 €
 Título: Nike Air Jordan 11 Retro Gamma Blue 2025 CT8012-047 EU 45 US 11 Nuevas DS
 Específicos: Marca Jordan · Modelo Air Jordan 11 · Color Negro/Azul · Talla EU 45 / US 11 / UK 10 · Referencia CT8012-047 · Año 2025
 Referencia talla cercana: 295 €.
 
-## 5. Jordan 4 Frozen Moments (mujer) — 319 €
+## 5. Jordan 4 Frozen Moments (mujer) — 379 €
 Título: Nike Air Jordan 4 Retro Frozen Moments AQ9129-001 EU 44 W 11.5 / M 10 Nuevas
 Específicos: Marca Jordan · Modelo Air Jordan 4 · Departamento Mujer (vale para hombre US 10) · Color Gris · Talla EU 44 / W 11.5 / M 10 · Referencia AQ9129-001
 Referencia: 230–370 €.
 
-## 6. sacai x Fragment Nike LDWaffle Light Smoke Grey — 289 €
+## 6. sacai x Fragment Nike LDWaffle Light Smoke Grey — 349 €
 Título: Nike LDWaffle sacai x Fragment Light Smoke Grey DH2684-001 EU 44 US 10 Nuevas DS
 Específicos: Marca Nike · Modelo LDWaffle · Colaboración sacai / Fragment · Color Gris · Talla EU 44 / US 10 / UK 9 · Referencia DH2684-001
 Referencia: 231 € de media, hasta 336 €.
 
-## 7. Off-White x Nike Dunk Low Lot 34 — 289 €
+## 7. Off-White x Nike Dunk Low Lot 34 — 349 €
 Título: Nike Dunk Low Off-White Lot 34 of 50 DJ0950-102 EU 44 US 10 Nuevas DS
 Específicos: Marca Nike · Modelo Dunk Low · Colaboración Off-White · Color Blanco roto/Gris · Talla EU 44 / US 10 / UK 9 · Referencia DJ0950-102
 Referencia Lot 34: 175–250 €; otros lotes hasta 318 €.
 
-## 8. Nike SB Dunk Low Neckface — 299 €
+## 8. Nike SB Dunk Low Neckface — 359 €
 Título: Nike SB Dunk Low Pro QS Neckface DQ4488-001 EU 45 US 11 Nuevas DS
 Específicos: Marca Nike · Modelo SB Dunk Low · Colaboración Neckface · Color Negro · Talla EU 45 / US 11 / UK 10 · Referencia DQ4488-001
 Referencia: 254 € de media, hasta 277 €.
 
-## 9. Jordan 4 SE Black Canvas — 279 €
+## 9. Jordan 4 SE Black Canvas — 339 €
 Título: Nike Air Jordan 4 Retro SE Black Canvas DH7138-006 EU 45 US 11 Nuevas DS
 Específicos: Marca Jordan · Modelo Air Jordan 4 · Color Negro/Gris · Talla EU 45 / US 11 / UK 10 · Referencia DH7138-006
 Referencia: 210–316 €.
 
-## 10. Run The Jewels x Nike SB Dunk Low — 189 €
+## 10. Run The Jewels x Nike SB Dunk Low — 229 €
 Título: Nike SB Dunk Low Run The Jewels 4/20 DO9404-400 EU 45 US 11 Nuevas DS
 Específicos: Marca Nike · Modelo SB Dunk Low · Colaboración Run The Jewels · Color Azul/Rosa · Talla EU 45 / US 11 / UK 10 · Referencia DO9404-400
 Referencia: 156 € de media, hasta 180 €.
 
-## 11. Nike Dunk Low LeBron Fruity Pebbles — 159 €
+## 11. Nike Dunk Low LeBron Fruity Pebbles — 189 €
 Título: Nike Dunk Low QS LeBron Fruity Pebbles DH8009-600 EU 45 US 11 Nuevas DS
 Específicos: Marca Nike · Modelo Dunk Low · Color Rojo/Azul · Talla EU 45 / US 11 / UK 10 · Referencia DH8009-600
 Referencia: ~130 € (datos con ruido, revisar).
