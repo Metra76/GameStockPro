@@ -1,5 +1,6 @@
 # Anuncio pendiente: Pack Switch 2 Zelda 40 aniversario + Ocarina of Time foil
 
+Pendiente (06/12): en eBay quitar "+ pegatinas" de la línea del juego y añadir en EXTRA DE COLECCIÓN "• Tarjetas de pegatinas de The Legend of Zelda: Ocarina of Time" / "• The Legend of Zelda: Ocarina of Time sticker cards" (Juan: el juego se vende sin pegatinas; las pegatinas van en el pack).
 Estado (24/11/2026): PUBLICADO en el anuncio 287607242637, 1.550 € (antes 1.450), ofertas, envío 50/100. Incluye póster exclusivo GAME (18/11) y la Ocarina of Time eléctrica HORI para Switch 2 (añadida 24/11; reservada en Wakkap, sale 27/11 — falta foto).
 Nota: se quitó "la carátula foil está AGOTADA" (GAME la tenía a la venta el 09/11); ahora pone "unidades limitadas".
 Precio: 1.450 € con Mejor oferta (decidido por Juan el 10/11/2026). Envío 50 € España / 100 € resto del mundo (pack grande y de mucho valor: envío asegurado).
@@ -31,7 +32,7 @@ CONSOLA
 • Cable HDMI Ultra High Speed
 
 JUEGO
-• The Legend of Zelda: Ocarina of Time (Nintendo Switch 2) — edición con CARÁTULA FOIL en relieve + pegatinas
+• The Legend of Zelda: Ocarina of Time (Nintendo Switch 2) — edición con CARÁTULA FOIL en relieve
 • Póster de doble cara exclusivo de GAME con el arte del juego
 
 ACCESORIOS
@@ -76,7 +77,7 @@ CONSOLE
 • Ultra High Speed HDMI cable
 
 GAME
-• The Legend of Zelda: Ocarina of Time (Nintendo Switch 2) — embossed FOIL COVER edition + stickers
+• The Legend of Zelda: Ocarina of Time (Nintendo Switch 2) — embossed FOIL COVER edition
 • Exclusive double-sided GAME poster with the game's artwork
 
 ACCESSORIES
