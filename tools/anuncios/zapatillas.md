@@ -129,3 +129,5 @@ Fotos: tools/anuncios/fotos/nanox (9).
 Nota envío internacional (Juan 07/12): 100 € con aviso de tarifa genérica en la descripción. Pendiente añadir la nota a los 4 publicados.
 
 ## 4b. Off-White Lot 34: fotos en tools/anuncios/fotos/offwhite (11). DJ0950-102 EU 44. Zip tie azul, cordones dorados extra, etiqueta Nike Sportswear FA21. Arruga leve en puntera izq.
+
+## Black Cat 2025: fotos en tools/anuncios/fotos/blackcat (8). FV5029-010 EU 45. OJO: no es Black Canvas (DH7138-006). Confirmar con Juan.
