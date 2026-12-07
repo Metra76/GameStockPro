@@ -24,6 +24,7 @@ Referencia vendidas US 10: 581–627 €. Ninguna en venta en talla 44.
 Título: Nike SB Dunk Low Concepts Orange Lobster FD8776-800 EU 45 US 11 Nuevas DS
 Específicos: Marca Nike · Modelo SB Dunk Low · Colaboración Concepts · Color Naranja · Talla EU 45 / US 11 / UK 10 · Referencia FD8776-800 · Año 2023
 Referencia: 410 € de media, 554 € en tallas cercanas.
+Incluye: cordones de repuesto (verde agua, naranja y blanco) y las gomas negras de la puntera ("pinzas" de langosta). Fotos: tools/anuncios/fotos/lobster (8).
 
 ## 3. Jordan 4 White Thunder — 439 €
 Título: Nike Air Jordan 4 Retro White Thunder FQ8138-001 EU 45 US 11 Nuevas DS
