@@ -46,6 +46,7 @@ Referencia: 230–370 €.
 Título: Nike LDWaffle sacai x Fragment Light Smoke Grey DH2684-001 EU 44 US 10 Nuevas DS
 Específicos: Marca Nike · Modelo LDWaffle · Colaboración sacai / Fragment · Color Gris · Talla EU 44 / US 10 / UK 9 · Referencia DH2684-001
 Referencia: 231 € de media, hasta 336 €.
+Incluye: cordones blancos de repuesto en su bolsa. Fotos: tools/anuncios/fotos/sacai (9).
 
 ## 7. Off-White x Nike Dunk Low Lot 34 — 469 €
 Título: Nike Dunk Low Off-White Lot 34 of 50 DJ0950-102 EU 44 US 10 Nuevas DS
