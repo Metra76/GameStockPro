@@ -16,4 +16,4 @@ def desc(modelo,sku,eu,us,uk,extra_es,extra_en,caja_es="",caja_en=""):
 🚚 Ships within 1-2 business days, double-boxed. Worldwide tracked shipping.<br>
 🌍 International shipping: standard rate, may vary by country — please ask before buying.<br>
 💬 Reasonable offers welcome. Photos show the exact pair you will receive.</p>
-<p>🔥 <b>MÁS MODELOS DISPONIBLES / MORE MODELS AVAILABLE</b> — pregúntame / ask me:<br>{otras}</p>"""
+<p>🔥 <b>Tengo más modelos disponibles (Jordan, Dunk, Yeezy…): pregúntame. / More pairs available — just ask.</b></p>"""
