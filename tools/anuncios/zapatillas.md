@@ -121,3 +121,5 @@ Fotos: tools/anuncios/fotos/nanox (9).
 ## 11b. Fruity Pebbles: fotos en tools/anuncios/fotos/pebbles (10). Cordones de repuesto blanco y morado. Mancha leve en la parte blanca del talón izquierdo (confirmar con Juan).
 
 ## 8b. Neckface: fotos en tools/anuncios/fotos/neckface (9). Incluye parche bordado extra de Neckface en su bolsa y etiqueta colgante.
+
+## 7b. Frozen Moments: fotos en tools/anuncios/fotos/frozen (9). W 11.5 / M 10 / EU 44, AQ9129-001.
