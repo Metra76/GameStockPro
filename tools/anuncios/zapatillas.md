@@ -19,6 +19,7 @@ REGLA DE PRECIO (Juan, 03/12): precio + envío algo por debajo de lo que paga el
 Título: Nike Kobe 6 Protro Grinch CW2190-300 EU 44 US 10 Nuevas DS con caja
 Específicos: Marca Nike · Modelo Kobe 6 Protro · Línea de producto Kobe · Color Verde · Talla EU 44 / US 10 / UK 9 · Referencia CW2190-300 · Año 2020
 Referencia vendidas US 10: 581–627 €. Ninguna en venta en talla 44.
+Incluye: cordones rojos de repuesto en su bolsa Nike. Fotos: tools/anuncios/fotos/grinch (8).
 
 ## 2. Concepts x Nike SB Dunk Low Orange Lobster — 659 €
 Título: Nike SB Dunk Low Concepts Orange Lobster FD8776-800 EU 45 US 11 Nuevas DS
