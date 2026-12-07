@@ -113,7 +113,7 @@ Envío: España 50 € · resto del mundo a cotizar (6 cajas, ~6 kg, no entra en
 En la descripción: "Si te interesa algún par suelto, consúltame." / "Single pairs available on request."
 
 
-## 13. Reebok Nano X Wonder Woman — 189 € (03/12: pasa del lote a suelta)
+## 13. Reebok Nano X Wonder Woman — 225 € (Juan) (03/12: pasa del lote a suelta)
 Título: Reebok Nano X Wonder Woman H04708 EU 44 US 10.5 Nuevas con Etiquetas y Caja Comic
 No hay ninguna a la venta en su talla en StockX; Juan: "ponlas más bien caras". Vendidas: usada ~138 €; activas nuevas en eBay 180-182 €.
 Fotos: tools/anuncios/fotos/nanox (9).
