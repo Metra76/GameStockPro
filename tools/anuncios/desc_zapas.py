@@ -9,9 +9,11 @@ def desc(modelo,sku,eu,us,uk,extra_es,extra_en,caja_es="",caja_en=""):
 <p>🇪🇸 Zapatillas <b>nuevas, sin usar (deadstock)</b>, con su caja original. 100% originales: la etiqueta de la caja coincide con la etiqueta interior (fotos).<br>
 📦 Incluye: {extra_es}{caja_es}<br>
 🚚 Envío en 24-48 h laborables, doble caja y bien protegidas. Envío a todo el mundo con seguimiento.<br>
+🌍 Envío internacional: tarifa genérica; según el país puede variar, consúltame antes de comprar.<br>
 💬 Acepto ofertas razonables. Las fotos son del par exacto que recibirás.</p>
 <p>🇬🇧 <b>Brand new, unworn (deadstock)</b>, in original box. 100% authentic: box label matches the inner tag (see photos).<br>
 📦 Includes: {extra_en}{caja_en}<br>
 🚚 Ships within 1-2 business days, double-boxed. Worldwide tracked shipping.<br>
+🌍 International shipping: standard rate, may vary by country — please ask before buying.<br>
 💬 Reasonable offers welcome. Photos show the exact pair you will receive.</p>
 <p>🔥 <b>MÁS MODELOS DISPONIBLES / MORE MODELS AVAILABLE</b> — pregúntame / ask me:<br>{otras}</p>"""
