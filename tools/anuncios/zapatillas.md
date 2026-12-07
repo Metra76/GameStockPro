@@ -123,3 +123,5 @@ Fotos: tools/anuncios/fotos/nanox (9).
 ## 8b. Neckface: fotos en tools/anuncios/fotos/neckface (9). Incluye parche bordado extra de Neckface en su bolsa y etiqueta colgante.
 
 ## 7b. Frozen Moments: fotos en tools/anuncios/fotos/frozen (9). W 11.5 / M 10 / EU 44, AQ9129-001.
+
+## 5b. White Thunder: fotos en tools/anuncios/fotos/whitethunder (8). FQ8138-001 EU 45.
