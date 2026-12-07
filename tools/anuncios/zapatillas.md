@@ -111,3 +111,11 @@ Contenido:
 Valor por separado (vendidas eBay): Foam Runner ~103 c/u, Slate Marine ~95, Slate Grey ~89, Salt ~72 → ~565 €. Coste 480 €.
 Envío: España 50 € · resto del mundo a cotizar (6 cajas, ~6 kg, no entra en la tarifa de 100 €)
 En la descripción: "Si te interesa algún par suelto, consúltame." / "Single pairs available on request."
+
+
+## 13. Reebok Nano X Wonder Woman — 189 € (03/12: pasa del lote a suelta)
+Título: Reebok Nano X Wonder Woman H04708 EU 44 US 10.5 Nuevas con Etiquetas y Caja Comic
+No hay ninguna a la venta en su talla en StockX; Juan: "ponlas más bien caras". Vendidas: usada ~138 €; activas nuevas en eBay 180-182 €.
+Fotos: tools/anuncios/fotos/nanox (9).
+
+## 11b. Fruity Pebbles: fotos en tools/anuncios/fotos/pebbles (10). Cordones de repuesto blanco y morado. Mancha leve en la parte blanca del talón izquierdo (confirmar con Juan).
