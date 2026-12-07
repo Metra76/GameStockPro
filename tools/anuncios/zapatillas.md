@@ -1,5 +1,7 @@
 # Anuncios zapatillas — eBay (trenkes76)
 
+PUBLICADOS 07/12/2026: Grinch 287784840676 (869), Lobster 287784841679 (659), sacai 287784842935 (469). Descripción con lista "MÁS MODELOS DISPONIBLES" (tools/anuncios/desc_zapas.py).
+
 Preparados el 03/12/2026. Pendiente: fotos de cada par (zapatilla por los dos lados, suela, etiqueta de la caja con el SKU y la caja).
 
 Comunes a todos:
