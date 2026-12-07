@@ -133,3 +133,5 @@ Nota envío internacional (Juan 07/12): 100 € con aviso de tarifa genérica en
 ## Black Cat 2025: fotos en tools/anuncios/fotos/blackcat (8). FV5029-010 EU 45. OJO: no es Black Canvas (DH7138-006). Confirmar con Juan.
 
 Juan 07/12: sin lista de modelos en la descripción (solo "tengo más modelos, pregúntame"); quitar la lista de los 4 publicados. Black Cat 2025: mínimo 325 €.
+
+PUBLICADOS 07/12 (tarde): Off-White 287785161220 (469), White Thunder 287785162413 (439), Frozen 287785168186 (379), Neckface 287785171503 (359), Black Canvas 287785173862 (339), Black Cat 287785175874 (325), Nano X 287785177484 (225), Fruity Pebbles 287785178748 (189). Revisados Grinch/Lobster/sacai/Gamma: sin lista de modelos + nota envío internacional.
