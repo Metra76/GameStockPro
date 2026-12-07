@@ -557,6 +557,13 @@ function reducer(state,action){
       const products=state.products.map(p=>port[p.id]&&!p.cover?{...p,cover:port[p.id]}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes1411c:true}};break;
     }
+    case "AJUSTES_0712A":{
+      // Juan: tiene Black Canvas y Black Cat 2025 (FV5029-010). El 03/12 se quito por error el 327 como repetido: se vuelve a dar de alta como Black Cat (coste 210 como la ficha original)
+      const ts=new Date().toISOString().split("T")[0];
+      const n={...EMPTY_P,id:1764600000001,nombre:"Jordan 4 Black Cat 2025 T45",sku:"FV5029-010",categoria:"Zapatillas",condicion:"Nuevo",edicion:"Estándar",stock:1,precioCompra:210,valorMercado:210,valorFuente:"manual",valorFecha:ts,ebayData:null,priceHistory:[],notas:"Repuesto 07/12/2026 (se quitó por error como repetida el 03/12). Pendiente valorar"};
+      const products=state.products.some(p=>p.id===n.id)?state.products:[...state.products,n];
+      next={...state,products,flags:{...(state.flags||{}),ajustes0712a:true}};break;
+    }
     case "AJUSTES_0312J":{
       // Juan: las SB Dunk talla 40 (FZ3129-200) se las quedo su mujer: fuera del stock
       const usada=(state.movements||[]).some(m=>m.productoId===319);
@@ -2460,6 +2467,7 @@ function App(){
     if(!f.ajustes0312h){dispatch({type:"AJUSTES_0312H"});setTimeout(()=>subirNube(),41000);}
     if(!f.ajustes0312i){dispatch({type:"AJUSTES_0312I"});setTimeout(()=>subirNube(),42000);}
     if(!f.ajustes0312j){dispatch({type:"AJUSTES_0312J"});setTimeout(()=>subirNube(),43000);}
+    if(!f.ajustes0712a){dispatch({type:"AJUSTES_0712A"});setTimeout(()=>subirNube(),44000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
