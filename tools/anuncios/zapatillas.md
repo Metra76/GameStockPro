@@ -127,3 +127,5 @@ Fotos: tools/anuncios/fotos/nanox (9).
 ## 5b. White Thunder: fotos en tools/anuncios/fotos/whitethunder (8). FQ8138-001 EU 45.
 
 Nota envío internacional (Juan 07/12): 100 € con aviso de tarifa genérica en la descripción. Pendiente añadir la nota a los 4 publicados.
+
+## 4b. Off-White Lot 34: fotos en tools/anuncios/fotos/offwhite (11). DJ0950-102 EU 44. Zip tie azul, cordones dorados extra, etiqueta Nike Sportswear FA21. Arruga leve en puntera izq.
