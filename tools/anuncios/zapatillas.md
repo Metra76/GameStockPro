@@ -119,3 +119,5 @@ No hay ninguna a la venta en su talla en StockX; Juan: "ponlas más bien caras".
 Fotos: tools/anuncios/fotos/nanox (9).
 
 ## 11b. Fruity Pebbles: fotos en tools/anuncios/fotos/pebbles (10). Cordones de repuesto blanco y morado. Mancha leve en la parte blanca del talón izquierdo (confirmar con Juan).
+
+## 8b. Neckface: fotos en tools/anuncios/fotos/neckface (9). Incluye parche bordado extra de Neckface en su bolsa y etiqueta colgante.
