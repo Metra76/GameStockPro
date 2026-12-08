@@ -13,11 +13,14 @@ window.trk = async (kind, fromRe, toRe) => {
   menuBtn.click(); await sl(700);
   const cambiar = [...document.querySelectorAll('[role=menuitem],button,li,a')].find(e => e.offsetParent && /^Cambiar servicio$/.test(e.innerText.trim()));
   if (!cambiar) return 'NOMENU';
-  cambiar.click(); await sl(2000);
-  const dlg = [...document.querySelectorAll('[role=dialog]')].find(d => d.offsetParent && /Cambiar servicio/.test(d.innerText));
+  cambiar.click();
+  let dlg, target;
+  for (let i = 0; i < 40 && !target; i++) {
+    await sl(500);
+    dlg = [...document.querySelectorAll('[role=dialog],.lightbox-dialog,div')].filter(d => d.offsetParent && /Cambiar servicio/.test(d.innerText || '') && d.querySelector('input[type=radio]')).sort((a, b) => a.innerText.length - b.innerText.length)[0];
+    if (dlg) target = [...dlg.querySelectorAll('input[type=radio]')].find(r => toRe.test((r.closest('label')?.innerText || r.parentElement?.parentElement?.innerText || '') + (r.getAttribute('aria-label') || '')));
+  }
   if (!dlg) return 'NODLG';
-  const radios = [...dlg.querySelectorAll('input[type=radio]')];
-  const target = radios.find(r => toRe.test((r.closest('label,li,div')?.innerText || '') + (r.getAttribute('aria-label') || '')));
   if (!target) return 'NOTARGET';
   target.click(); await sl(800);
   const listo = () => [...dlg.querySelectorAll('button')].find(b => /^Listo$/.test(b.innerText.trim()));
