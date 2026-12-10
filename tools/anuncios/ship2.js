@@ -26,8 +26,12 @@ window.shp = async (newPrice, eu) => {
     await sl(2500);
     const c2 = document.querySelector('input[name=intlShippingPrice2]')?.closest('.shipping-card');
     if (!c2) return 'NOCARD2';
-    [...c2.querySelectorAll('button')].find(b => /Realiza envíos a/.test(b.innerText)).click();
-    let d2; for (let i = 0; i < 20 && !d2; i++) { await sl(500); const r = [...document.querySelectorAll('input[type=radio]')].find(x => vis(x.parentElement) && /@dialog/.test(x.id)); d2 = r && (r.closest('[role=dialog]') || r.closest('.lightbox-dialog')); }
+    let d2;
+    for (let k = 0; k < 4 && !d2; k++) {
+      c2.scrollIntoView({ block: 'center' }); await sl(600);
+      [...c2.querySelectorAll('button')].find(b => /Realiza envíos a/.test(b.innerText)).click();
+      for (let i = 0; i < 10 && !d2; i++) { await sl(500); const r = [...document.querySelectorAll('input[type=radio]')].find(x => vis(x.parentElement) && /@dialog/.test(x.id)); d2 = r && (r.closest('[role=dialog]') || r.closest('.lightbox-dialog')); }
+    }
     if (!d2) return 'NODESTDLG';
     const txt2 = c => { let p = c; for (let i = 0; i < 5 && p; i++) { p = p.parentElement; if (p && (p.innerText || '').trim().length > 3) return p.innerText.trim(); } return ''; };
     const rad = [...d2.querySelectorAll('input[type=radio]')].find(r => /^Destino$/.test(txt2(r)));
