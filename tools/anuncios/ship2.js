@@ -18,7 +18,8 @@ window.shp = async (newPrice, eu) => {
     add.click();
     let dlg; for (let i = 0; i < 20 && !dlg; i++) { await sl(500); dlg = dialog(/Añadir servicios/); }
     if (!dlg) return 'NOADDDLG';
-    const cb = [...dlg.querySelectorAll('input[type=checkbox]')].find(c => { const t = (c.closest('label')?.innerText || c.parentElement?.parentElement?.innerText || ''); return t.split('\n')[0].trim() === svcName; });
+    const txt = c => { let p = c; for (let i = 0; i < 5 && p; i++) { p = p.parentElement; if (p && (p.innerText || '').trim().length > 10) return p.innerText; } return ''; };
+    const cb = [...dlg.querySelectorAll('input[type=checkbox]')].map(c => [c, txt(c)]).filter(([c, t]) => t.includes(svcName)).sort((a, b) => a[1].length - b[1].length)[0]?.[0];
     if (!cb) return 'NOSVC ' + svcName;
     if (!cb.checked) cb.click(); await sl(500);
     [...dlg.querySelectorAll('button')].find(b => /^Guardar$/.test(b.innerText.trim())).click();
@@ -28,9 +29,10 @@ window.shp = async (newPrice, eu) => {
     [...c2.querySelectorAll('button')].find(b => /Realiza envíos a/.test(b.innerText)).click();
     let d2; for (let i = 0; i < 20 && !d2; i++) { await sl(500); d2 = dialog(/Destinos/); }
     if (!d2) return 'NODESTDLG';
-    const rad = [...d2.querySelectorAll('input[type=radio]')].find(r => /^Destino$/.test((r.closest('label')?.innerText || r.parentElement?.innerText || '').trim()));
+    const txt2 = c => { let p = c; for (let i = 0; i < 5 && p; i++) { p = p.parentElement; if (p && (p.innerText || '').trim().length > 3) return p.innerText.trim(); } return ''; };
+    const rad = [...d2.querySelectorAll('input[type=radio]')].find(r => /^Destino$/.test(txt2(r)));
     rad?.click(); await sl(1000);
-    const eu1 = [...d2.querySelectorAll('input[type=checkbox]')].find(c => /Europa \(incluido el Reino Unido\)/.test(c.closest('label')?.innerText || c.parentElement?.innerText || ''));
+    const eu1 = [...d2.querySelectorAll('input[type=checkbox]')].find(c => /^Europa \(incluido el Reino Unido\)$/.test(txt2(c)));
     if (!eu1) return 'NOEUROPA';
     if (!eu1.checked) eu1.click(); await sl(500);
     [...d2.querySelectorAll('button')].find(b => /^Listo$/.test(b.innerText.trim())).click();
