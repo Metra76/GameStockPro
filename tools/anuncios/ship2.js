@@ -16,18 +16,18 @@ window.shp = async (newPrice, eu) => {
     const svcName = card1.querySelector('.shipping-card__name').innerText.trim();
     const add = [...card1.parentElement.parentElement.querySelectorAll('button')].find(b => /Añadir servicios/.test(b.innerText));
     add.click();
-    let dlg; for (let i = 0; i < 20 && !dlg; i++) { await sl(500); dlg = dialog(/Añadir servicios/); }
-    if (!dlg) return 'NOADDDLG';
-    const txt = c => { let p = c; for (let i = 0; i < 5 && p; i++) { p = p.parentElement; if (p && (p.innerText || '').trim().length > 10) return p.innerText; } return ''; };
-    const cb = [...dlg.querySelectorAll('input[type=checkbox]')].map(c => [c, txt(c)]).filter(([c, t]) => t.includes(svcName)).sort((a, b) => a[1].length - b[1].length)[0]?.[0];
+    const CODES = { 'Correos: Paq Premium Internacional': 'ES_PaqueteInternacionalPrioritario', 'Correos: cartas certificadas internacionales': 'ES_CartasPostalCertifiedInternational', 'Correos: Paquete internacional económico': 'ES_EconomyPacketInternational' };
+    const code = CODES[svcName]; if (!code) return 'NOCODE ' + svcName;
+    let cb; for (let i = 0; i < 20 && !cb; i++) { await sl(500); cb = [...document.querySelectorAll('input[type=checkbox]')].find(c => c.value === code && /@dialog/.test(c.id) && vis(c.parentElement)); }
     if (!cb) return 'NOSVC ' + svcName;
-    if (!cb.checked) cb.click(); await sl(500);
+    const dlg = cb.closest('[role=dialog]') || cb.closest('.lightbox-dialog') || document;
+    if (!cb.checked) cb.click(); await sl(600);
     [...dlg.querySelectorAll('button')].find(b => /^Guardar$/.test(b.innerText.trim())).click();
     await sl(2500);
     const c2 = document.querySelector('input[name=intlShippingPrice2]')?.closest('.shipping-card');
     if (!c2) return 'NOCARD2';
     [...c2.querySelectorAll('button')].find(b => /Realiza envíos a/.test(b.innerText)).click();
-    let d2; for (let i = 0; i < 20 && !d2; i++) { await sl(500); d2 = dialog(/Destinos/); }
+    let d2; for (let i = 0; i < 20 && !d2; i++) { await sl(500); const r = [...document.querySelectorAll('input[type=radio]')].find(x => vis(x.parentElement) && /@dialog/.test(x.id)); d2 = r && (r.closest('[role=dialog]') || r.closest('.lightbox-dialog')); }
     if (!d2) return 'NODESTDLG';
     const txt2 = c => { let p = c; for (let i = 0; i < 5 && p; i++) { p = p.parentElement; if (p && (p.innerText || '').trim().length > 3) return p.innerText.trim(); } return ''; };
     const rad = [...d2.querySelectorAll('input[type=radio]')].find(r => /^Destino$/.test(txt2(r)));
