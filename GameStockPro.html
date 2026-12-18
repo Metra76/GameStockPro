@@ -549,6 +549,12 @@ function reducer(state,action){
       });
       next={...state,products,historial,vendidosAplicado:actualizado};break;
     }
+    case "AJUSTES_1812C":{
+      // Valores puestos a mano corregidos con vendidos reales (estudio 13/12): DualSense TLOU 112, DualSense 30 Aniv. 165, Persona 3 Portable LR 118
+      const fix={306:112,305:165,220:118};const ts="2026-12-18";
+      const products=state.products.map(p=>{if(!(p.id in fix)) return p;const ph=[...(p.priceHistory||[])];ph.push({date:ts,price:fix[p.id]});return {...p,valorMercado:fix[p.id],valorFecha:ts,priceHistory:ph};});
+      next={...state,products,flags:{...(state.flags||{}),ajustes1812c:true}};break;
+    }
     case "AJUSTES_1812B":{
       // Repaso PAL 18/12/2026: valores puestos a mano corregidos con ventas PAL (Lumiere PAL 245-280; Dagdan PAL ~139)
       const fix={1:260,1761700000031:140};const ts="2026-12-18";
@@ -2484,6 +2490,7 @@ function App(){
     if(!f.ajustes0712a){dispatch({type:"AJUSTES_0712A"});setTimeout(()=>subirNube(),44000);}
     if(!f.ajustes1812a){dispatch({type:"AJUSTES_1812A"});setTimeout(()=>subirNube(),45000);}
     if(!f.ajustes1812b){dispatch({type:"AJUSTES_1812B"});setTimeout(()=>subirNube(),46000);}
+    if(!f.ajustes1812c){dispatch({type:"AJUSTES_1812C"});setTimeout(()=>subirNube(),47000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
