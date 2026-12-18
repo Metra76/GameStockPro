@@ -549,6 +549,14 @@ function reducer(state,action){
       });
       next={...state,products,historial,vendidosAplicado:actualizado};break;
     }
+    case "AJUSTES_1812A":{
+      // Metroid Ravenous Edicion Especial vendido en eBay (preventa) el 17/12/2026: 199 + 50 envio = 249, tarifas 30,04. Unidad pagada en El Corte Ingles a 119. Sale el 28/01/2027.
+      const pid=1766000000001,mid=1766000000002;
+      const products=state.products.some(p=>p.id===pid)?state.products:[...state.products,{id:pid,sku:"SW2-MR1",nombre:"Metroid Ravenous – Edición Especial (amiibo + Steelbook)",categoria:"Switch 2",region:"PAL ESP",edicion:"Edición Especial",condicion:"Precintado",lanzamiento:"2027-01-28",stock:0,precioCompra:119,valorMercado:199,valorFuente:"manual",fechaCompra:"",priceHistory:[]}];
+      const movements=state.movements.some(m=>m.id===mid)?state.movements:[...state.movements,{id:mid,tipo:"Venta",fecha:"2026-12-17",productoId:pid,nombreProducto:"Metroid Ravenous – Edición Especial (amiibo + Steelbook)",categoriaVenta:"Switch 2",cantidad:1,coste:119,precioVenta:249,ebayFee:30.04,nota:"eBay · preventa · 199 + 50 envío · tarifas 30,04 · unidad de El Corte Inglés · enviar cuando salga (28/01/2027)"}];
+      const reservas=(state.reservas||[]).map(r=>r.id===27&&!/vendida en eBay/.test(r.notas||"")?{...r,notas:(r.notas||"")+" · esta unidad ya está vendida en eBay (17/12): enviarla al recogerla"}:r);
+      next={...state,products,movements,reservas,flags:{...(state.flags||{}),ajustes1812a:true}};break;
+    }
     case "AJUSTES_1411C":{
       // Portadas que faltaban (solo si la ficha no tiene ninguna)
       const IG="https://images.igdb.com/igdb/image/upload/t_cover_big/";
@@ -2468,6 +2476,7 @@ function App(){
     if(!f.ajustes0312i){dispatch({type:"AJUSTES_0312I"});setTimeout(()=>subirNube(),42000);}
     if(!f.ajustes0312j){dispatch({type:"AJUSTES_0312J"});setTimeout(()=>subirNube(),43000);}
     if(!f.ajustes0712a){dispatch({type:"AJUSTES_0712A"});setTimeout(()=>subirNube(),44000);}
+    if(!f.ajustes1812a){dispatch({type:"AJUSTES_1812A"});setTimeout(()=>subirNube(),45000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}

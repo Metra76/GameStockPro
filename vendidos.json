@@ -1,1858 +1,2234 @@
 {
- "actualizado": "2026-11-30",
- "nota": "Valores de ventas reales de eBay (precio + envío), nuevos/precintados y misma edición. Lo actualiza el repaso semanal de Claude.",
- "items": [
-  {
-   "id": 2,
-   "valor": 371,
-   "fecha": "2026-11-09",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 340,
-   "valor": 112,
-   "fecha": "2026-11-30",
-   "n": 4,
-   "region": "PAL"
-  },
-  {
-   "id": 263,
-   "valor": 91,
-   "fecha": "2026-11-16",
-   "n": 5,
-   "region": "mixta"
-  },
-  {
-   "id": 262,
-   "valor": 172,
-   "fecha": "2026-11-16",
-   "n": 3,
-   "region": "mixta"
-  },
-  {
-   "id": 192,
-   "valor": 152,
-   "fecha": "2026-10-20",
-   "n": 0
-  },
-  {
-   "id": 271,
-   "valor": 95,
-   "fecha": "2026-10-20",
-   "n": 0
-  },
-  {
-   "id": 248,
-   "valor": 88,
-   "fecha": "2026-11-16",
-   "n": 5,
-   "region": "PAL"
-  },
-  {
-   "id": 10,
-   "valor": 80,
-   "fecha": "2026-10-20",
-   "n": 0
-  },
-  {
-   "id": 27,
-   "valor": 65,
-   "fecha": "2026-10-20",
-   "n": 0
-  },
-  {
-   "id": 112,
-   "valor": 131,
-   "fecha": "2026-10-20",
-   "n": 0
-  },
-  {
-   "id": 229,
-   "valor": 48,
-   "fecha": "2026-10-20",
-   "n": 0
-  },
-  {
-   "id": 8,
-   "valor": 40,
-   "fecha": "2026-10-26",
-   "n": 8
-  },
-  {
-   "id": 9,
-   "valor": 44,
-   "fecha": "2026-10-26",
-   "n": 13
-  },
-  {
-   "id": 57,
-   "valor": 37,
-   "fecha": "2026-10-26",
-   "n": 9
-  },
-  {
-   "id": 58,
-   "valor": 35,
-   "fecha": "2026-10-26",
-   "n": 11
-  },
-  {
-   "id": 65,
-   "valor": 36,
-   "fecha": "2026-10-26",
-   "n": 32
-  },
-  {
-   "id": 81,
-   "valor": 32,
-   "fecha": "2026-10-26",
-   "n": 4
-  },
-  {
-   "id": 122,
-   "valor": 66,
-   "fecha": "2026-11-13",
-   "n": 5,
-   "region": "PAL"
-  },
-  {
-   "id": 129,
-   "valor": 54,
-   "fecha": "2026-10-26",
-   "n": 3
-  },
-  {
-   "id": 135,
-   "valor": 208,
-   "fecha": "2026-10-26",
-   "n": 17
-  },
-  {
-   "id": 157,
-   "valor": 41,
-   "fecha": "2026-10-26",
-   "n": 45
-  },
-  {
-   "id": 159,
-   "valor": 82,
-   "fecha": "2026-10-26",
-   "n": 4
-  },
-  {
-   "id": 242,
-   "valor": 36,
-   "fecha": "2026-10-26",
-   "n": 8
-  },
-  {
-   "id": 243,
-   "valor": 64,
-   "fecha": "2026-10-26",
-   "n": 8
-  },
-  {
-   "id": 7,
-   "valor": 46,
-   "fecha": "2026-10-26",
-   "n": 4
-  },
-  {
-   "id": 11,
-   "valor": 98,
-   "fecha": "2026-10-26",
-   "n": 7
-  },
-  {
-   "id": 14,
-   "valor": 34,
-   "fecha": "2026-10-26",
-   "n": 6
-  },
-  {
-   "id": 19,
-   "valor": 53,
-   "fecha": "2026-10-26",
-   "n": 13
-  },
-  {
-   "id": 22,
-   "valor": 58,
-   "fecha": "2026-10-26",
-   "n": 4
-  },
-  {
-   "id": 23,
-   "valor": 52,
-   "fecha": "2026-10-26",
-   "n": 18
-  },
-  {
-   "id": 28,
-   "valor": 47,
-   "fecha": "2026-10-26",
-   "n": 14
-  },
-  {
-   "id": 29,
-   "valor": 38,
-   "fecha": "2026-10-26",
-   "n": 12
-  },
-  {
-   "id": 33,
-   "valor": 40,
-   "fecha": "2026-10-26",
-   "n": 7
-  },
-  {
-   "id": 37,
-   "valor": 41,
-   "fecha": "2026-10-26",
-   "n": 5
-  },
-  {
-   "id": 40,
-   "valor": 36,
-   "fecha": "2026-10-26",
-   "n": 9
-  },
-  {
-   "id": 44,
-   "valor": 37,
-   "fecha": "2026-10-26",
-   "n": 4
-  },
-  {
-   "id": 52,
-   "valor": 43,
-   "fecha": "2026-11-02",
-   "n": 13
-  },
-  {
-   "id": 93,
-   "valor": 45,
-   "fecha": "2026-11-02",
-   "n": 7
-  },
-  {
-   "id": 95,
-   "valor": 55,
-   "fecha": "2026-11-02",
-   "n": 8
-  },
-  {
-   "id": 174,
-   "valor": 53,
-   "fecha": "2026-11-02",
-   "n": 16
-  },
-  {
-   "id": 289,
-   "valor": 53,
-   "fecha": "2026-11-02",
-   "n": 16
-  },
-  {
-   "id": 186,
-   "valor": 77,
-   "fecha": "2026-11-02",
-   "n": 7
-  },
-  {
-   "id": 288,
-   "valor": 81,
-   "fecha": "2026-11-16",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 154,
-   "valor": 39,
-   "fecha": "2026-11-02",
-   "n": 36
-  },
-  {
-   "id": 12,
-   "valor": 40,
-   "fecha": "2026-11-02",
-   "n": 4
-  },
-  {
-   "id": 16,
-   "valor": 58,
-   "fecha": "2026-11-02",
-   "n": 3
-  },
-  {
-   "id": 20,
-   "valor": 44,
-   "fecha": "2026-11-09",
-   "n": 4,
-   "region": "PAL"
-  },
-  {
-   "id": 21,
-   "valor": 41,
-   "fecha": "2026-11-02",
-   "n": 32
-  },
-  {
-   "id": 30,
-   "valor": 46,
-   "fecha": "2026-11-02",
-   "n": 27
-  },
-  {
-   "id": 34,
-   "valor": 34,
-   "fecha": "2026-11-02",
-   "n": 14
-  },
-  {
-   "id": 45,
-   "valor": 41,
-   "fecha": "2026-11-02",
-   "n": 37
-  },
-  {
-   "id": 46,
-   "valor": 38,
-   "fecha": "2026-11-02",
-   "n": 43
-  },
-  {
-   "id": 49,
-   "valor": 50,
-   "fecha": "2026-11-02",
-   "n": 8
-  },
-  {
-   "id": 51,
-   "valor": 46,
-   "fecha": "2026-11-02",
-   "n": 22
-  },
-  {
-   "id": 56,
-   "valor": 82,
-   "fecha": "2026-11-02",
-   "n": 22
-  },
-  {
-   "id": 59,
-   "valor": 36,
-   "fecha": "2026-11-02",
-   "n": 16
-  },
-  {
-   "id": 60,
-   "valor": 36,
-   "fecha": "2026-11-02",
-   "n": 16
-  },
-  {
-   "id": 63,
-   "valor": 75,
-   "fecha": "2026-11-09",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 64,
-   "valor": 75,
-   "fecha": "2026-11-02",
-   "n": 15
-  },
-  {
-   "id": 276,
-   "valor": 61,
-   "fecha": "2026-11-16",
-   "n": 5,
-   "region": "mixta"
-  },
-  {
-   "id": 68,
-   "valor": 44,
-   "fecha": "2026-11-09",
-   "n": 6,
-   "region": "PAL"
-  },
-  {
-   "id": 70,
-   "valor": 33,
-   "fecha": "2026-11-02",
-   "n": 44
-  },
-  {
-   "id": 71,
-   "valor": 30,
-   "fecha": "2026-11-02",
-   "n": 8
-  },
-  {
-   "id": 1761700000001,
-   "valor": 694,
-   "fecha": "2026-11-06",
-   "n": 85
-  },
-  {
-   "id": 1761700000002,
-   "valor": 210,
-   "fecha": "2026-11-06",
-   "n": 12
-  },
-  {
-   "id": 1761700000003,
-   "valor": 107,
-   "fecha": "2026-11-06",
-   "n": 104
-  },
-  {
-   "id": 1762400000001,
-   "valor": 120,
-   "fecha": "2026-11-06",
-   "n": 28
-  },
-  {
-   "id": 79,
-   "valor": 51,
-   "fecha": "2026-11-06",
-   "n": 19
-  },
-  {
-   "id": 78,
-   "valor": 41,
-   "fecha": "2026-11-06",
-   "n": 17
-  },
-  {
-   "id": 88,
-   "valor": 53,
-   "fecha": "2026-11-06",
-   "n": 17
-  },
-  {
-   "id": 91,
-   "valor": 42,
-   "fecha": "2026-11-06",
-   "n": 3
-  },
-  {
-   "id": 92,
-   "valor": 69,
-   "fecha": "2026-11-06",
-   "n": 11
-  },
-  {
-   "id": 83,
-   "valor": 63,
-   "fecha": "2026-11-06",
-   "n": 11
-  },
-  {
-   "id": 90,
-   "valor": 46,
-   "fecha": "2026-11-06",
-   "n": 15
-  },
-  {
-   "id": 85,
-   "valor": 31,
-   "fecha": "2026-11-06",
-   "n": 8
-  },
-  {
-   "id": 76,
-   "valor": 49,
-   "fecha": "2026-11-06",
-   "n": 3
-  },
-  {
-   "id": 84,
-   "valor": 69,
-   "fecha": "2026-11-06",
-   "n": 4
-  },
-  {
-   "id": 82,
-   "valor": 43,
-   "fecha": "2026-11-06",
-   "n": 3
-  },
-  {
-   "id": 75,
-   "valor": 29,
-   "fecha": "2026-11-06",
-   "n": 3
-  },
-  {
-   "id": 165,
-   "valor": 167,
-   "fecha": "2026-11-13",
-   "n": 4,
-   "region": "PAL"
-  },
-  {
-   "id": 195,
-   "valor": 68,
-   "fecha": "2026-11-13",
-   "n": 4,
-   "region": "PAL"
-  },
-  {
-   "id": 187,
-   "valor": 76,
-   "fecha": "2026-11-06",
-   "n": 44
-  },
-  {
-   "id": 108,
-   "valor": 76,
-   "fecha": "2026-11-06",
-   "n": 34
-  },
-  {
-   "id": 209,
-   "valor": 36,
-   "fecha": "2026-11-13",
-   "n": 4,
-   "region": "PAL"
-  },
-  {
-   "id": 251,
-   "valor": 54,
-   "fecha": "2026-11-06",
-   "n": 7
-  },
-  {
-   "id": 125,
-   "valor": 63,
-   "fecha": "2026-11-06",
-   "n": 41
-  },
-  {
-   "id": 161,
-   "valor": 74,
-   "fecha": "2026-11-06",
-   "n": 16
-  },
-  {
-   "id": 152,
-   "valor": 83,
-   "fecha": "2026-11-06",
-   "n": 19
-  },
-  {
-   "id": 210,
-   "valor": 73,
-   "fecha": "2026-11-06",
-   "n": 14
-  },
-  {
-   "id": 270,
-   "valor": 71,
-   "fecha": "2026-11-16",
-   "n": 19,
-   "region": "mixta"
-  },
-  {
-   "id": 286,
-   "valor": 91,
-   "fecha": "2026-11-16",
-   "n": 73,
-   "region": "mixta"
-  },
-  {
-   "id": 123,
-   "valor": 70,
-   "fecha": "2026-11-06",
-   "n": 8
-  },
-  {
-   "id": 181,
-   "valor": 54,
-   "fecha": "2026-11-06",
-   "n": 10
-  },
-  {
-   "id": 120,
-   "valor": 60,
-   "fecha": "2026-11-06",
-   "n": 12
-  },
-  {
-   "id": 219,
-   "valor": 140,
-   "fecha": "2026-11-06",
-   "n": 22
-  },
-  {
-   "id": 153,
-   "valor": 53,
-   "fecha": "2026-11-13",
-   "n": 4,
-   "region": "PAL"
-  },
-  {
-   "id": 128,
-   "valor": 57,
-   "fecha": "2026-11-06",
-   "n": 39
-  },
-  {
-   "id": 109,
-   "valor": 61,
-   "fecha": "2026-11-13",
-   "n": 5,
-   "region": "PAL"
-  },
-  {
-   "id": 199,
-   "valor": 57,
-   "fecha": "2026-11-13",
-   "n": 5,
-   "region": "PAL"
-  },
-  {
-   "id": 301,
-   "valor": 83,
-   "fecha": "2026-11-30",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 102,
-   "valor": 62,
-   "fecha": "2026-11-06",
-   "n": 40
-  },
-  {
-   "id": 198,
-   "valor": 51,
-   "fecha": "2026-11-06",
-   "n": 55
-  },
-  {
-   "id": 247,
-   "valor": 53,
-   "fecha": "2026-11-16",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 207,
-   "valor": 75,
-   "fecha": "2026-11-06",
-   "n": 64
-  },
-  {
-   "id": 292,
-   "valor": 77,
-   "fecha": "2026-11-30",
-   "n": 55,
-   "region": "mixta"
-  },
-  {
-   "id": 107,
-   "valor": 52,
-   "fecha": "2026-11-13",
-   "n": 5,
-   "region": "PAL"
-  },
-  {
-   "id": 103,
-   "valor": 72,
-   "fecha": "2026-11-06",
-   "n": 50
-  },
-  {
-   "id": 285,
-   "valor": 85,
-   "fecha": "2026-11-16",
-   "n": 68,
-   "region": "mixta"
-  },
-  {
-   "id": 113,
-   "valor": 42,
-   "fecha": "2026-11-13",
-   "n": 5,
-   "region": "PAL"
-  },
-  {
-   "id": 111,
-   "valor": 52,
-   "fecha": "2026-11-07",
-   "n": 31
-  },
-  {
-   "id": 160,
-   "valor": 44,
-   "fecha": "2026-11-07",
-   "n": 17
-  },
-  {
-   "id": 98,
-   "valor": 43,
-   "fecha": "2026-11-13",
-   "n": 4,
-   "region": "PAL"
-  },
-  {
-   "id": 149,
-   "valor": 60,
-   "fecha": "2026-11-07",
-   "n": 52
-  },
-  {
-   "id": 252,
-   "valor": 65,
-   "fecha": "2026-11-07",
-   "n": 38
-  },
-  {
-   "id": 193,
-   "valor": 66,
-   "fecha": "2026-11-07",
-   "n": 14
-  },
-  {
-   "id": 212,
-   "valor": 58,
-   "fecha": "2026-11-13",
-   "n": 5,
-   "region": "PAL"
-  },
-  {
-   "id": 105,
-   "valor": 46,
-   "fecha": "2026-11-07",
-   "n": 36
-  },
-  {
-   "id": 164,
-   "valor": 50,
-   "fecha": "2026-11-13",
-   "n": 4,
-   "region": "PAL"
-  },
-  {
-   "id": 151,
-   "valor": 50,
-   "fecha": "2026-11-13",
-   "n": 5,
-   "region": "PAL"
-  },
-  {
-   "id": 222,
-   "valor": 65,
-   "fecha": "2026-11-07",
-   "n": 25
-  },
-  {
-   "id": 216,
-   "valor": 65,
-   "fecha": "2026-11-13",
-   "n": 4,
-   "region": "PAL"
-  },
-  {
-   "id": 1794009941498,
-   "valor": 144,
-   "fecha": "2026-11-30",
-   "n": 18,
-   "region": "mixta"
-  },
-  {
-   "id": 194,
-   "valor": 65,
-   "fecha": "2026-11-07",
-   "n": 31
-  },
-  {
-   "id": 201,
-   "valor": 44,
-   "fecha": "2026-11-07",
-   "n": 20
-  },
-  {
-   "id": 303,
-   "valor": 61,
-   "fecha": "2026-11-30",
-   "n": 13,
-   "region": "mixta"
-  },
-  {
-   "id": 221,
-   "valor": 38,
-   "fecha": "2026-11-07",
-   "n": 15
-  },
-  {
-   "id": 227,
-   "valor": 63,
-   "fecha": "2026-11-07",
-   "n": 38
-  },
-  {
-   "id": 294,
-   "valor": 54,
-   "fecha": "2026-11-07",
-   "n": 13
-  },
-  {
-   "id": 175,
-   "valor": 42,
-   "fecha": "2026-11-07",
-   "n": 13
-  },
-  {
-   "id": 197,
-   "valor": 81,
-   "fecha": "2026-11-07",
-   "n": 15
-  },
-  {
-   "id": 282,
-   "valor": 49,
-   "fecha": "2026-11-16",
-   "n": 62,
-   "region": "mixta"
-  },
-  {
-   "id": 183,
-   "valor": 51,
-   "fecha": "2026-11-07",
-   "n": 43
-  },
-  {
-   "id": 265,
-   "valor": 54,
-   "fecha": "2026-11-16",
-   "n": 45,
-   "region": "mixta"
-  },
-  {
-   "id": 104,
-   "valor": 45,
-   "fecha": "2026-11-07",
-   "n": 59
-  },
-  {
-   "id": 256,
-   "valor": 45,
-   "fecha": "2026-11-16",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 235,
-   "valor": 52,
-   "fecha": "2026-11-07",
-   "n": 53
-  },
-  {
-   "id": 138,
-   "valor": 44,
-   "fecha": "2026-11-07",
-   "n": 38
-  },
-  {
-   "id": 249,
-   "valor": 45,
-   "fecha": "2026-11-16",
-   "n": 42,
-   "region": "mixta"
-  },
-  {
-   "id": 218,
-   "valor": 43,
-   "fecha": "2026-11-07",
-   "n": 44
-  },
-  {
-   "id": 295,
-   "valor": 79,
-   "fecha": "2026-11-30",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 144,
-   "valor": 48,
-   "fecha": "2026-11-13",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 146,
-   "valor": 49,
-   "fecha": "2026-11-07",
-   "n": 15
-  },
-  {
-   "id": 230,
-   "valor": 63,
-   "fecha": "2026-11-07",
-   "n": 15
-  },
-  {
-   "id": 304,
-   "valor": 77,
-   "fecha": "2026-11-30",
-   "n": 17,
-   "region": "mixta"
-  },
-  {
-   "id": 172,
-   "valor": 52,
-   "fecha": "2026-11-07",
-   "n": 9
-  },
-  {
-   "id": 131,
-   "valor": 41,
-   "fecha": "2026-11-07",
-   "n": 4
-  },
-  {
-   "id": 167,
-   "valor": 51,
-   "fecha": "2026-11-13",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 116,
-   "valor": 37,
-   "fecha": "2026-11-07",
-   "n": 42
-  },
-  {
-   "id": 280,
-   "valor": 408,
-   "fecha": "2026-11-16",
-   "n": 29,
-   "region": "mixta"
-  },
-  {
-   "id": 42,
-   "valor": 405,
-   "fecha": "2026-11-07",
-   "n": 14,
-   "region": "mixta"
-  },
-  {
-   "id": 338,
-   "valor": 371,
-   "fecha": "2026-11-30",
-   "n": 19,
-   "region": "mixta"
-  },
-  {
-   "id": 337,
-   "valor": 163,
-   "fecha": "2026-11-30",
-   "n": 41,
-   "region": "mixta"
-  },
-  {
-   "id": 4,
-   "valor": 275,
-   "fecha": "2026-11-07",
-   "n": 4,
-   "region": "mixta"
-  },
-  {
-   "id": 39,
-   "valor": 227,
-   "fecha": "2026-11-07",
-   "n": 5,
-   "region": "mixta"
-  },
-  {
-   "id": 55,
-   "valor": 171,
-   "fecha": "2026-11-07",
-   "n": 26,
-   "region": "mixta"
-  },
-  {
-   "id": 297,
-   "valor": 187,
-   "fecha": "2026-11-30",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 94,
-   "valor": 162,
-   "fecha": "2026-11-07",
-   "n": 10,
-   "region": "mixta"
-  },
-  {
-   "id": 101,
-   "valor": 98,
-   "fecha": "2026-11-07",
-   "n": 16,
-   "region": "mixta"
-  },
-  {
-   "id": 77,
-   "valor": 104,
-   "fecha": "2026-11-07",
-   "n": 57,
-   "region": "mixta"
-  },
-  {
-   "id": 118,
-   "valor": 55,
-   "fecha": "2026-11-07",
-   "n": 18,
-   "region": "mixta"
-  },
-  {
-   "id": 136,
-   "valor": 34,
-   "fecha": "2026-11-13",
-   "n": 4,
-   "region": "PAL"
-  },
-  {
-   "id": 119,
-   "valor": 30,
-   "fecha": "2026-11-13",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 121,
-   "valor": 45,
-   "fecha": "2026-11-07",
-   "n": 21,
-   "region": "mixta"
-  },
-  {
-   "id": 115,
-   "valor": 48,
-   "fecha": "2026-11-07",
-   "n": 15,
-   "region": "mixta"
-  },
-  {
-   "id": 133,
-   "valor": 68,
-   "fecha": "2026-11-07",
-   "n": 10,
-   "region": "PAL"
-  },
-  {
-   "id": 127,
-   "valor": 47,
-   "fecha": "2026-11-07",
-   "n": 13,
-   "region": "mixta"
-  },
-  {
-   "id": 124,
-   "valor": 57,
-   "fecha": "2026-11-07",
-   "n": 9,
-   "region": "mixta"
-  },
-  {
-   "id": 156,
-   "valor": 41,
-   "fecha": "2026-11-07",
-   "n": 33,
-   "region": "mixta"
-  },
-  {
-   "id": 267,
-   "valor": 48,
-   "fecha": "2026-11-16",
-   "n": 49,
-   "region": "mixta"
-  },
-  {
-   "id": 215,
-   "valor": 43,
-   "fecha": "2026-11-07",
-   "n": 41,
-   "region": "mixta"
-  },
-  {
-   "id": 225,
-   "valor": 39,
-   "fecha": "2026-11-07",
-   "n": 12,
-   "region": "mixta"
-  },
-  {
-   "id": 346,
-   "valor": 54,
-   "fecha": "2026-11-30",
-   "n": 25,
-   "region": "mixta"
-  },
-  {
-   "id": 158,
-   "valor": 58,
-   "fecha": "2026-11-13",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 208,
-   "valor": 64,
-   "fecha": "2026-11-07",
-   "n": 8,
-   "region": "mixta"
-  },
-  {
-   "id": 139,
-   "valor": 107,
-   "fecha": "2026-11-07",
-   "n": 15,
-   "region": "mixta"
-  },
-  {
-   "id": 180,
-   "valor": 66,
-   "fecha": "2026-11-13",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 291,
-   "valor": 57,
-   "fecha": "2026-11-07",
-   "n": 4,
-   "region": "mixta"
-  },
-  {
-   "id": 302,
-   "valor": 49,
-   "fecha": "2026-11-30",
-   "n": 16,
-   "region": "mixta"
-  },
-  {
-   "id": 339,
-   "valor": 42,
-   "fecha": "2026-11-30",
-   "n": 32,
-   "region": "mixta"
-  },
-  {
-   "id": 299,
-   "valor": 56,
-   "fecha": "2026-11-30",
-   "n": 7,
-   "region": "mixta"
-  },
-  {
-   "id": 97,
-   "valor": 48,
-   "fecha": "2026-11-07",
-   "n": 10,
-   "region": "mixta"
-  },
-  {
-   "id": 253,
-   "valor": 57,
-   "fecha": "2026-11-16",
-   "n": 6,
-   "region": "mixta"
-  },
-  {
-   "id": 290,
-   "valor": 59,
-   "fecha": "2026-11-07",
-   "n": 11,
-   "region": "mixta"
-  },
-  {
-   "id": 206,
-   "valor": 50,
-   "fecha": "2026-11-07",
-   "n": 33,
-   "region": "mixta"
-  },
-  {
-   "id": 170,
-   "valor": 50,
-   "fecha": "2026-11-07",
-   "n": 44,
-   "region": "mixta"
-  },
-  {
-   "id": 300,
-   "valor": 52,
-   "fecha": "2026-11-30",
-   "n": 28,
-   "region": "mixta"
-  },
-  {
-   "id": 224,
-   "valor": 45,
-   "fecha": "2026-11-07",
-   "n": 23,
-   "region": "mixta"
-  },
-  {
-   "id": 188,
-   "valor": 42,
-   "fecha": "2026-11-13",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 238,
-   "valor": 49,
-   "fecha": "2026-11-07",
-   "n": 67,
-   "region": "mixta"
-  },
-  {
-   "id": 244,
-   "valor": 52,
-   "fecha": "2026-11-07",
-   "n": 29,
-   "region": "mixta"
-  },
-  {
-   "id": 254,
-   "valor": 42,
-   "fecha": "2026-11-07",
-   "n": 5,
-   "region": "PAL"
-  },
-  {
-   "id": 246,
-   "valor": 37,
-   "fecha": "2026-11-07",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 345,
-   "valor": 38,
-   "fecha": "2026-11-07",
-   "n": 27,
-   "region": "mixta"
-  },
-  {
-   "id": 99,
-   "valor": 103,
-   "fecha": "2026-11-07",
-   "n": 3,
-   "region": "mixta"
-  },
-  {
-   "id": 257,
-   "valor": 58,
-   "fecha": "2026-11-16",
-   "n": 28,
-   "region": "mixta"
-  },
-  {
-   "id": 211,
-   "valor": 43,
-   "fecha": "2026-11-07",
-   "n": 12,
-   "region": "mixta"
-  },
-  {
-   "id": 281,
-   "valor": 49,
-   "fecha": "2026-11-16",
-   "n": 7,
-   "region": "mixta"
-  },
-  {
-   "id": 202,
-   "valor": 43,
-   "fecha": "2026-11-07",
-   "n": 9,
-   "region": "mixta"
-  },
-  {
-   "id": 241,
-   "valor": 57,
-   "fecha": "2026-11-07",
-   "n": 25,
-   "region": "mixta"
-  },
-  {
-   "id": 140,
-   "valor": 43,
-   "fecha": "2026-11-07",
-   "n": 3,
-   "region": "mixta"
-  },
-  {
-   "id": 342,
-   "valor": 66,
-   "fecha": "2026-11-30",
-   "n": 9,
-   "region": "mixta"
-  },
-  {
-   "id": 182,
-   "valor": 62,
-   "fecha": "2026-11-07",
-   "n": 4,
-   "region": "mixta"
-  },
-  {
-   "id": 250,
-   "valor": 42,
-   "fecha": "2026-11-16",
-   "n": 4,
-   "region": "mixta"
-  },
-  {
-   "id": 343,
-   "valor": 51,
-   "fecha": "2026-11-30",
-   "n": 4,
-   "region": "PAL"
-  },
-  {
-   "id": 287,
-   "valor": 40,
-   "fecha": "2026-11-07",
-   "n": 39,
-   "region": "mixta"
-  },
-  {
-   "id": 261,
-   "valor": 54,
-   "fecha": "2026-11-07",
-   "n": 4,
-   "region": "mixta"
-  },
-  {
-   "id": 273,
-   "valor": 194,
-   "fecha": "2026-11-16",
-   "n": 10,
-   "region": "mixta"
-  },
-  {
-   "id": 38,
-   "valor": 178,
-   "fecha": "2026-11-08",
-   "n": 24,
-   "region": "mixta"
-  },
-  {
-   "id": 200,
-   "valor": 92,
-   "fecha": "2026-11-08",
-   "n": 8,
-   "region": "mixta"
-  },
-  {
-   "id": 106,
-   "valor": 120,
-   "fecha": "2026-11-08",
-   "n": 9,
-   "region": "mixta"
-  },
-  {
-   "id": 32,
-   "valor": 122,
-   "fecha": "2026-11-08",
-   "n": 6,
-   "region": "mixta"
-  },
-  {
-   "id": 150,
-   "valor": 117,
-   "fecha": "2026-11-08",
-   "n": 25,
-   "region": "mixta"
-  },
-  {
-   "id": 61,
-   "valor": 101,
-   "fecha": "2026-11-08",
-   "n": 20,
-   "region": "mixta"
-  },
-  {
-   "id": 217,
-   "valor": 115,
-   "fecha": "2026-11-08",
-   "n": 17,
-   "region": "mixta"
-  },
-  {
-   "id": 43,
-   "valor": 126,
-   "fecha": "2026-11-08",
-   "n": 11,
-   "region": "mixta"
-  },
-  {
-   "id": 36,
-   "valor": 104,
-   "fecha": "2026-11-08",
-   "n": 31,
-   "region": "mixta"
-  },
-  {
-   "id": 86,
-   "valor": 86,
-   "fecha": "2026-11-08",
-   "n": 6,
-   "region": "mixta"
-  },
-  {
-   "id": 168,
-   "valor": 82,
-   "fecha": "2026-11-08",
-   "n": 24,
-   "region": "mixta"
-  },
-  {
-   "id": 41,
-   "valor": 90,
-   "fecha": "2026-11-08",
-   "n": 12,
-   "region": "mixta"
-  },
-  {
-   "id": 6,
-   "valor": 82,
-   "fecha": "2026-11-08",
-   "n": 14,
-   "region": "mixta"
-  },
-  {
-   "id": 258,
-   "valor": 85,
-   "fecha": "2026-11-16",
-   "n": 23,
-   "region": "mixta"
-  },
-  {
-   "id": 89,
-   "valor": 71,
-   "fecha": "2026-11-08",
-   "n": 18,
-   "region": "mixta"
-  },
-  {
-   "id": 1760900000061,
-   "valor": 56,
-   "fecha": "2026-11-30",
-   "n": 47,
-   "region": "mixta"
-  },
-  {
-   "id": 148,
-   "valor": 76,
-   "fecha": "2026-11-08",
-   "n": 30,
-   "region": "mixta"
-  },
-  {
-   "id": 54,
-   "valor": 82,
-   "fecha": "2026-11-08",
-   "n": 27,
-   "region": "mixta"
-  },
-  {
-   "id": 24,
-   "valor": 157,
-   "fecha": "2026-11-08",
-   "n": 10,
-   "region": "mixta"
-  },
-  {
-   "id": 5,
-   "valor": 66,
-   "fecha": "2026-11-08",
-   "n": 16,
-   "region": "mixta"
-  },
-  {
-   "id": 25,
-   "valor": 81,
-   "fecha": "2026-11-08",
-   "n": 7,
-   "region": "mixta"
-  },
-  {
-   "id": 179,
-   "valor": 56,
-   "fecha": "2026-11-08",
-   "n": 44,
-   "region": "mixta"
-  },
-  {
-   "id": 203,
-   "valor": 70,
-   "fecha": "2026-11-08",
-   "n": 18,
-   "region": "mixta"
-  },
-  {
-   "id": 137,
-   "valor": 42,
-   "fecha": "2026-11-13",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 177,
-   "valor": 55,
-   "fecha": "2026-11-08",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 62,
-   "valor": 62,
-   "fecha": "2026-11-08",
-   "n": 11,
-   "region": "PAL"
-  },
-  {
-   "id": 26,
-   "valor": 44,
-   "fecha": "2026-11-08",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 347,
-   "valor": 49,
-   "fecha": "2026-11-30",
-   "n": 27,
-   "region": "mixta"
-  },
-  {
-   "id": 18,
-   "valor": 54,
-   "fecha": "2026-11-08",
-   "n": 63,
-   "region": "mixta"
-  },
-  {
-   "id": 48,
-   "valor": 57,
-   "fecha": "2026-11-08",
-   "n": 24,
-   "region": "mixta"
-  },
-  {
-   "id": 47,
-   "valor": 45,
-   "fecha": "2026-11-08",
-   "n": 4,
-   "region": "mixta"
-  },
-  {
-   "id": 53,
-   "valor": 52,
-   "fecha": "2026-11-08",
-   "n": 59,
-   "region": "mixta"
-  },
-  {
-   "id": 260,
-   "valor": 47,
-   "fecha": "2026-11-08",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 13,
-   "valor": 50,
-   "fecha": "2026-11-08",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 15,
-   "valor": 59,
-   "fecha": "2026-11-08",
-   "n": 6,
-   "region": "mixta"
-  },
-  {
-   "id": 130,
-   "valor": 49,
-   "fecha": "2026-11-08",
-   "n": 5,
-   "region": "mixta"
-  },
-  {
-   "id": 279,
-   "valor": 47,
-   "fecha": "2026-11-08",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 17,
-   "valor": 44,
-   "fecha": "2026-11-08",
-   "n": 9,
-   "region": "mixta"
-  },
-  {
-   "id": 74,
-   "valor": 43,
-   "fecha": "2026-11-08",
-   "n": 14,
-   "region": "mixta"
-  },
-  {
-   "id": 73,
-   "valor": 43,
-   "fecha": "2026-11-08",
-   "n": 21,
-   "region": "mixta"
-  },
-  {
-   "id": 189,
-   "valor": 35,
-   "fecha": "2026-11-08",
-   "n": 6,
-   "region": "mixta"
-  },
-  {
-   "id": 69,
-   "valor": 45,
-   "fecha": "2026-11-08",
-   "n": 20,
-   "region": "mixta"
-  },
-  {
-   "id": 35,
-   "valor": 40,
-   "fecha": "2026-11-08",
-   "n": 12,
-   "region": "mixta"
-  },
-  {
-   "id": 245,
-   "valor": 48,
-   "fecha": "2026-11-16",
-   "n": 5,
-   "region": "mixta"
-  },
-  {
-   "id": 80,
-   "valor": 42,
-   "fecha": "2026-11-09",
-   "n": 13,
-   "region": "mixta"
-  },
-  {
-   "id": 87,
-   "valor": 49,
-   "fecha": "2026-11-09",
-   "n": 3,
-   "region": "mixta"
-  },
-  {
-   "id": 1763000000101,
-   "valor": 50,
-   "fecha": "2026-11-12",
-   "n": 9,
-   "region": "mixta"
-  },
-  {
-   "id": 100,
-   "valor": 51,
-   "fecha": "2026-11-13",
-   "n": 5,
-   "region": "mixta"
-  },
-  {
-   "id": 117,
-   "valor": 65,
-   "fecha": "2026-11-13",
-   "n": 29,
-   "region": "mixta"
-  },
-  {
-   "id": 132,
-   "valor": 65,
-   "fecha": "2026-11-13",
-   "n": 23,
-   "region": "mixta"
-  },
-  {
-   "id": 134,
-   "valor": 59,
-   "fecha": "2026-11-13",
-   "n": 9,
-   "region": "mixta"
-  },
-  {
-   "id": 214,
-   "valor": 29,
-   "fecha": "2026-11-13",
-   "n": 5,
-   "region": "PAL"
-  },
-  {
-   "id": 232,
-   "valor": 61,
-   "fecha": "2026-11-13",
-   "n": 3,
-   "region": "PAL"
-  },
-  {
-   "id": 142,
-   "valor": 155,
-   "fecha": "2026-11-13",
-   "n": 47,
-   "region": "mixta"
-  },
-  {
-   "id": 143,
-   "valor": 49,
-   "fecha": "2026-11-13",
-   "n": 9,
-   "region": "mixta"
-  },
-  {
-   "id": 147,
-   "valor": 51,
-   "fecha": "2026-11-13",
-   "n": 4,
-   "region": "mixta"
-  },
-  {
-   "id": 162,
-   "valor": 31,
-   "fecha": "2026-11-13",
-   "n": 22,
-   "region": "mixta"
-  },
-  {
-   "id": 166,
-   "valor": 88,
-   "fecha": "2026-11-13",
-   "n": 4,
-   "region": "mixta"
-  },
-  {
-   "id": 169,
-   "valor": 26,
-   "fecha": "2026-11-13",
-   "n": 16,
-   "region": "mixta"
-  },
-  {
-   "id": 178,
-   "valor": 60,
-   "fecha": "2026-11-13",
-   "n": 5,
-   "region": "mixta"
-  },
-  {
-   "id": 185,
-   "valor": 53,
-   "fecha": "2026-11-13",
-   "n": 35,
-   "region": "mixta"
-  },
-  {
-   "id": 191,
-   "valor": 70,
-   "fecha": "2026-11-13",
-   "n": 3,
-   "region": "mixta"
-  },
-  {
-   "id": 196,
-   "valor": 33,
-   "fecha": "2026-11-13",
-   "n": 4,
-   "region": "mixta"
-  },
-  {
-   "id": 226,
-   "valor": 31,
-   "fecha": "2026-11-13",
-   "n": 13,
-   "region": "mixta"
-  },
-  {
-   "id": 228,
-   "valor": 46,
-   "fecha": "2026-11-13",
-   "n": 3,
-   "region": "mixta"
-  },
-  {
-   "id": 231,
-   "valor": 31,
-   "fecha": "2026-11-13",
-   "n": 3,
-   "region": "mixta"
-  },
-  {
-   "id": 233,
-   "valor": 48,
-   "fecha": "2026-11-13",
-   "n": 9,
-   "region": "mixta"
-  },
-  {
-   "id": 234,
-   "valor": 47,
-   "fecha": "2026-11-13",
-   "n": 7,
-   "region": "mixta"
-  },
-  {
-   "id": 239,
-   "valor": 32,
-   "fecha": "2026-11-13",
-   "n": 8,
-   "region": "mixta"
-  },
-  {
-   "id": 278,
-   "valor": 37,
-   "fecha": "2026-11-16",
-   "n": 16,
-   "region": "mixta"
-  },
-  {
-   "id": 283,
-   "valor": 38,
-   "fecha": "2026-11-16",
-   "n": 26,
-   "region": "mixta"
-  },
-  {
-   "id": 284,
-   "valor": 28,
-   "fecha": "2026-11-16",
-   "n": 12,
-   "region": "mixta"
-  },
-  {
-   "id": 344,
-   "valor": 38,
-   "fecha": "2026-11-30",
-   "n": 6,
-   "region": "mixta"
-  }
- ]
+"actualizado": "2026-12-18",
+"nota": "Valores de ventas reales de eBay (precio + envío), nuevos/precintados y misma edición. Lo actualiza el repaso semanal de Claude.",
+"items": [
+{
+"id": 1,
+"valor": 167,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 2,
+"valor": 245,
+"fecha": "2026-12-13",
+"n": 8,
+"region": "mixta"
+},
+{
+"id": 4,
+"valor": 275,
+"fecha": "2026-11-07",
+"n": 4,
+"region": "mixta"
+},
+{
+"id": 5,
+"valor": 56,
+"fecha": "2026-12-13",
+"n": 12,
+"region": "mixta"
+},
+{
+"id": 6,
+"valor": 56,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 7,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 8,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 9,
+"region": "mixta"
+},
+{
+"id": 9,
+"valor": 24,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 10,
+"valor": 78,
+"fecha": "2026-12-13",
+"n": 6,
+"region": "mixta"
+},
+{
+"id": 11,
+"valor": 66,
+"fecha": "2026-12-13",
+"n": 13,
+"region": "mixta"
+},
+{
+"id": 12,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 13,
+"valor": 29,
+"fecha": "2026-12-13",
+"n": 13,
+"region": "mixta"
+},
+{
+"id": 14,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 15,
+"valor": 40,
+"fecha": "2026-12-13",
+"n": 10,
+"region": "mixta"
+},
+{
+"id": 16,
+"valor": 32,
+"fecha": "2026-12-13",
+"n": 6,
+"region": "mixta"
+},
+{
+"id": 17,
+"valor": 20,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 18,
+"valor": 36,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 19,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 11,
+"region": "mixta"
+},
+{
+"id": 20,
+"valor": 37,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 21,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 22,
+"valor": 30,
+"fecha": "2026-12-13",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 23,
+"valor": 33,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 24,
+"valor": 151,
+"fecha": "2026-12-13",
+"n": 8,
+"region": "mixta"
+},
+{
+"id": 25,
+"valor": 80,
+"fecha": "2026-12-13",
+"n": 11,
+"region": "mixta"
+},
+{
+"id": 26,
+"valor": 26,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 27,
+"valor": 65,
+"fecha": "2026-10-20",
+"n": 0
+},
+{
+"id": 28,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 29,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 30,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 31,
+"valor": 40,
+"fecha": "2026-12-13",
+"n": 6,
+"region": "mixta"
+},
+{
+"id": 32,
+"valor": 94,
+"fecha": "2026-12-13",
+"n": 8,
+"region": "mixta"
+},
+{
+"id": 33,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 9,
+"region": "mixta"
+},
+{
+"id": 34,
+"valor": 17,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 35,
+"valor": 23,
+"fecha": "2026-12-13",
+"n": 9,
+"region": "mixta"
+},
+{
+"id": 36,
+"valor": 94,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 37,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 8,
+"region": "mixta"
+},
+{
+"id": 38,
+"valor": 111,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 39,
+"valor": 202,
+"fecha": "2026-12-13",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 40,
+"valor": 16,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 41,
+"valor": 72,
+"fecha": "2026-12-13",
+"n": 10,
+"region": "mixta"
+},
+{
+"id": 42,
+"valor": 405,
+"fecha": "2026-11-07",
+"n": 14,
+"region": "mixta"
+},
+{
+"id": 43,
+"valor": 116,
+"fecha": "2026-12-13",
+"n": 9,
+"region": "mixta"
+},
+{
+"id": 44,
+"valor": 23,
+"fecha": "2026-12-13",
+"n": 6,
+"region": "mixta"
+},
+{
+"id": 45,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 46,
+"valor": 17,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 47,
+"valor": 33,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 48,
+"valor": 40,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 49,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 11,
+"region": "mixta"
+},
+{
+"id": 51,
+"valor": 33,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 52,
+"valor": 24,
+"fecha": "2026-12-13",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 53,
+"valor": 40,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 54,
+"valor": 67,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 55,
+"valor": 165,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 56,
+"valor": 64,
+"fecha": "2026-12-13",
+"n": 8,
+"region": "mixta"
+},
+{
+"id": 57,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 11,
+"region": "mixta"
+},
+{
+"id": 58,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 4,
+"region": "mixta"
+},
+{
+"id": 59,
+"valor": 17,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 60,
+"valor": 36,
+"fecha": "2026-11-02",
+"n": 16
+},
+{
+"id": 61,
+"valor": 67,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 62,
+"valor": 44,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 63,
+"valor": 26,
+"fecha": "2026-12-13",
+"n": 13,
+"region": "mixta"
+},
+{
+"id": 64,
+"valor": 37,
+"fecha": "2026-12-13",
+"n": 10,
+"region": "mixta"
+},
+{
+"id": 65,
+"valor": 20,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 68,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 69,
+"valor": 30,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 70,
+"valor": 20,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 71,
+"valor": 12,
+"fecha": "2026-12-13",
+"n": 14,
+"region": "mixta"
+},
+{
+"id": 72,
+"valor": 25,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 73,
+"valor": 23,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 74,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 75,
+"valor": 29,
+"fecha": "2026-11-06",
+"n": 3
+},
+{
+"id": 76,
+"valor": 49,
+"fecha": "2026-11-06",
+"n": 3
+},
+{
+"id": 77,
+"valor": 72,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 78,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 79,
+"valor": 38,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 80,
+"valor": 27,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 81,
+"valor": 20,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 82,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 11,
+"region": "mixta"
+},
+{
+"id": 83,
+"valor": 73,
+"fecha": "2026-12-13",
+"n": 12,
+"region": "mixta"
+},
+{
+"id": 84,
+"valor": 42,
+"fecha": "2026-12-13",
+"n": 9,
+"region": "mixta"
+},
+{
+"id": 85,
+"valor": 17,
+"fecha": "2026-12-13",
+"n": 14,
+"region": "mixta"
+},
+{
+"id": 86,
+"valor": 56,
+"fecha": "2026-12-13",
+"n": 11,
+"region": "mixta"
+},
+{
+"id": 87,
+"valor": 45,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 88,
+"valor": 35,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 89,
+"valor": 51,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 90,
+"valor": 30,
+"fecha": "2026-12-13",
+"n": 10,
+"region": "mixta"
+},
+{
+"id": 91,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 4,
+"region": "mixta"
+},
+{
+"id": 92,
+"valor": 62,
+"fecha": "2026-12-13",
+"n": 4,
+"region": "mixta"
+},
+{
+"id": 93,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 10,
+"region": "mixta"
+},
+{
+"id": 94,
+"valor": 150,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 95,
+"valor": 35,
+"fecha": "2026-12-13",
+"n": 13,
+"region": "mixta"
+},
+{
+"id": 97,
+"valor": 31,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 98,
+"valor": 47,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 99,
+"valor": 39,
+"fecha": "2026-12-13",
+"n": 3,
+"region": "mixta"
+},
+{
+"id": 100,
+"valor": 36,
+"fecha": "2026-12-13",
+"n": 3,
+"region": "mixta"
+},
+{
+"id": 101,
+"valor": 79,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 102,
+"valor": 67,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 103,
+"valor": 48,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 104,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 105,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 106,
+"valor": 107,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 107,
+"valor": 48,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 108,
+"valor": 54,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 109,
+"valor": 54,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 111,
+"valor": 43,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 112,
+"valor": 67,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 113,
+"valor": 36,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 114,
+"valor": 135,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 115,
+"valor": 29,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 116,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 117,
+"valor": 46,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 118,
+"valor": 29,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 119,
+"valor": 20,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 120,
+"valor": 45,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 121,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 122,
+"valor": 45,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 123,
+"valor": 48,
+"fecha": "2026-12-13",
+"n": 11,
+"region": "mixta"
+},
+{
+"id": 124,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 125,
+"valor": 55,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 126,
+"valor": 101,
+"fecha": "2026-12-13",
+"n": 3,
+"region": "mixta"
+},
+{
+"id": 127,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 128,
+"valor": 44,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 129,
+"valor": 30,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 130,
+"valor": 31,
+"fecha": "2026-12-13",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 131,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 132,
+"valor": 44,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 133,
+"valor": 62,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 134,
+"valor": 45,
+"fecha": "2026-12-13",
+"n": 10,
+"region": "mixta"
+},
+{
+"id": 135,
+"valor": 208,
+"fecha": "2026-10-26",
+"n": 17
+},
+{
+"id": 136,
+"valor": 26,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 137,
+"valor": 54,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 138,
+"valor": 26,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 139,
+"valor": 56,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 140,
+"valor": 43,
+"fecha": "2026-11-07",
+"n": 3,
+"region": "mixta"
+},
+{
+"id": 142,
+"valor": 108,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 143,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 12,
+"region": "mixta"
+},
+{
+"id": 144,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 145,
+"valor": 78,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 146,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 13,
+"region": "mixta"
+},
+{
+"id": 147,
+"valor": 32,
+"fecha": "2026-12-13",
+"n": 3,
+"region": "mixta"
+},
+{
+"id": 148,
+"valor": 53,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 149,
+"valor": 45,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 150,
+"valor": 101,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 151,
+"valor": 36,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 152,
+"valor": 72,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 153,
+"valor": 47,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 154,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 155,
+"valor": 118,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 156,
+"valor": 29,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 157,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 158,
+"valor": 36,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 159,
+"valor": 82,
+"fecha": "2026-10-26",
+"n": 4
+},
+{
+"id": 160,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 161,
+"valor": 68,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 162,
+"valor": 11,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 163,
+"valor": 60,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 164,
+"valor": 39,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 165,
+"valor": 109,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 166,
+"valor": 88,
+"fecha": "2026-11-13",
+"n": 4,
+"region": "mixta"
+},
+{
+"id": 167,
+"valor": 55,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 168,
+"valor": 59,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 169,
+"valor": 14,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 170,
+"valor": 39,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 172,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 14,
+"region": "mixta"
+},
+{
+"id": 174,
+"valor": 53,
+"fecha": "2026-11-02",
+"n": 16
+},
+{
+"id": 175,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 176,
+"valor": 90,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 177,
+"valor": 33,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 178,
+"valor": 60,
+"fecha": "2026-11-13",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 179,
+"valor": 32,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 180,
+"valor": 50,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 181,
+"valor": 49,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 182,
+"valor": 48,
+"fecha": "2026-12-13",
+"n": 6,
+"region": "mixta"
+},
+{
+"id": 183,
+"valor": 37,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 185,
+"valor": 31,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 186,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 187,
+"valor": 56,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 188,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 189,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 10,
+"region": "mixta"
+},
+{
+"id": 190,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 191,
+"valor": 50,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 192,
+"valor": 152,
+"fecha": "2026-10-20",
+"n": 0
+},
+{
+"id": 193,
+"valor": 51,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 194,
+"valor": 47,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 195,
+"valor": 71,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 196,
+"valor": 18,
+"fecha": "2026-12-13",
+"n": 4,
+"region": "mixta"
+},
+{
+"id": 197,
+"valor": 45,
+"fecha": "2026-12-13",
+"n": 8,
+"region": "mixta"
+},
+{
+"id": 198,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 199,
+"valor": 57,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 200,
+"valor": 101,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 201,
+"valor": 25,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 202,
+"valor": 20,
+"fecha": "2026-12-13",
+"n": 14,
+"region": "mixta"
+},
+{
+"id": 203,
+"valor": 41,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 204,
+"valor": 47,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 206,
+"valor": 46,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 207,
+"valor": 60,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 208,
+"valor": 47,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 209,
+"valor": 36,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 210,
+"valor": 50,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 211,
+"valor": 43,
+"fecha": "2026-11-07",
+"n": 12,
+"region": "mixta"
+},
+{
+"id": 212,
+"valor": 45,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 213,
+"valor": 73,
+"fecha": "2026-12-13",
+"n": 4,
+"region": "mixta"
+},
+{
+"id": 214,
+"valor": 13,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 215,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 216,
+"valor": 32,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 217,
+"valor": 79,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 218,
+"valor": 23,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 219,
+"valor": 117,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 220,
+"valor": 118,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 221,
+"valor": 25,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 222,
+"valor": 47,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 223,
+"valor": 60,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 224,
+"valor": 26,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 225,
+"valor": 19,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 226,
+"valor": 10,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 227,
+"valor": 62,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 228,
+"valor": 46,
+"fecha": "2026-11-13",
+"n": 3,
+"region": "mixta"
+},
+{
+"id": 229,
+"valor": 25,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 230,
+"valor": 50,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 231,
+"valor": 17,
+"fecha": "2026-12-13",
+"n": 3,
+"region": "mixta"
+},
+{
+"id": 232,
+"valor": 26,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 233,
+"valor": 29,
+"fecha": "2026-12-13",
+"n": 10,
+"region": "mixta"
+},
+{
+"id": 234,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 8,
+"region": "mixta"
+},
+{
+"id": 235,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 237,
+"valor": 20,
+"fecha": "2026-12-13",
+"n": 10,
+"region": "mixta"
+},
+{
+"id": 238,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 239,
+"valor": 17,
+"fecha": "2026-12-13",
+"n": 10,
+"region": "mixta"
+},
+{
+"id": 240,
+"valor": 45,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 241,
+"valor": 30,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 242,
+"valor": 27,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 243,
+"valor": 36,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 244,
+"valor": 27,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 245,
+"valor": 36,
+"fecha": "2026-12-13",
+"n": 4,
+"region": "mixta"
+},
+{
+"id": 246,
+"valor": 29,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 247,
+"valor": 45,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 248,
+"valor": 72,
+"fecha": "2026-12-13",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 249,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 250,
+"valor": 42,
+"fecha": "2026-11-16",
+"n": 4,
+"region": "mixta"
+},
+{
+"id": 251,
+"valor": 38,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 252,
+"valor": 56,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 253,
+"valor": 40,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 254,
+"valor": 20,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 256,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 257,
+"valor": 43,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 258,
+"valor": 66,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 259,
+"valor": 40,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 260,
+"valor": 38,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 261,
+"valor": 54,
+"fecha": "2026-11-07",
+"n": 4,
+"region": "mixta"
+},
+{
+"id": 262,
+"valor": 185,
+"fecha": "2026-12-13",
+"n": 9,
+"region": "mixta"
+},
+{
+"id": 263,
+"valor": 82,
+"fecha": "2026-12-13",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 265,
+"valor": 40,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 266,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 267,
+"valor": 35,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 269,
+"valor": 73,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 270,
+"valor": 50,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 271,
+"valor": 56,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 273,
+"valor": 168,
+"fecha": "2026-12-13",
+"n": 9,
+"region": "mixta"
+},
+{
+"id": 274,
+"valor": 120,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 275,
+"valor": 52,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 276,
+"valor": 61,
+"fecha": "2026-11-16",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 277,
+"valor": 29,
+"fecha": "2026-12-13",
+"n": 3,
+"region": "mixta"
+},
+{
+"id": 278,
+"valor": 26,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 279,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 280,
+"valor": 371,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 281,
+"valor": 30,
+"fecha": "2026-12-13",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 282,
+"valor": 30,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 283,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 284,
+"valor": 10,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 285,
+"valor": 56,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 286,
+"valor": 56,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 287,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 288,
+"valor": 87,
+"fecha": "2026-12-13",
+"n": 4,
+"region": "mixta"
+},
+{
+"id": 289,
+"valor": 31,
+"fecha": "2026-12-13",
+"n": 9,
+"region": "mixta"
+},
+{
+"id": 290,
+"valor": 59,
+"fecha": "2026-11-07",
+"n": 11,
+"region": "mixta"
+},
+{
+"id": 291,
+"valor": 36,
+"fecha": "2026-12-13",
+"n": 3,
+"region": "mixta"
+},
+{
+"id": 292,
+"valor": 77,
+"fecha": "2026-11-30",
+"n": 55,
+"region": "mixta"
+},
+{
+"id": 294,
+"valor": 54,
+"fecha": "2026-11-07",
+"n": 13
+},
+{
+"id": 295,
+"valor": 26,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 296,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 3,
+"region": "mixta"
+},
+{
+"id": 297,
+"valor": 155,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 299,
+"valor": 33,
+"fecha": "2026-12-13",
+"n": 7,
+"region": "mixta"
+},
+{
+"id": 300,
+"valor": 37,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 301,
+"valor": 47,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 302,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 303,
+"valor": 36,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 304,
+"valor": 52,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 305,
+"valor": 165,
+"fecha": "2026-12-13",
+"n": 6,
+"region": "mixta"
+},
+{
+"id": 306,
+"valor": 112,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 337,
+"valor": 146,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 338,
+"valor": 264,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 339,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 340,
+"valor": 112,
+"fecha": "2026-11-30",
+"n": 4,
+"region": "PAL"
+},
+{
+"id": 341,
+"valor": 45,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 342,
+"valor": 43,
+"fecha": "2026-12-13",
+"n": 11,
+"region": "mixta"
+},
+{
+"id": 343,
+"valor": 36,
+"fecha": "2026-12-13",
+"n": 8,
+"region": "mixta"
+},
+{
+"id": 344,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 4,
+"region": "mixta"
+},
+{
+"id": 345,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 346,
+"valor": 35,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 347,
+"valor": 37,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1760900000061,
+"valor": 28,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1761700000001,
+"valor": 694,
+"fecha": "2026-11-06",
+"n": 85
+},
+{
+"id": 1761700000002,
+"valor": 210,
+"fecha": "2026-11-06",
+"n": 12
+},
+{
+"id": 1761700000003,
+"valor": 107,
+"fecha": "2026-11-06",
+"n": 104
+},
+{
+"id": 1761700000031,
+"valor": 145,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1762200000001,
+"valor": 43,
+"fecha": "2026-12-13",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 1762200000002,
+"valor": 45,
+"fecha": "2026-12-13",
+"n": 5,
+"region": "mixta"
+},
+{
+"id": 1762400000001,
+"valor": 101,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1763000000101,
+"valor": 45,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1763300000001,
+"valor": 34,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1763400000001,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 12,
+"region": "mixta"
+},
+{
+"id": 1764000000101,
+"valor": 57,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1764000000104,
+"valor": 135,
+"fecha": "2026-12-13",
+"n": 3,
+"region": "mixta"
+},
+{
+"id": 1764000000105,
+"valor": 25,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1764000000106,
+"valor": 24,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1764000000107,
+"valor": 65,
+"fecha": "2026-12-13",
+"n": 13,
+"region": "mixta"
+},
+{
+"id": 1764000000108,
+"valor": 33,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1764000000109,
+"valor": 31,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1764000000110,
+"valor": 22,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1764200000001,
+"valor": 39,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+},
+{
+"id": 1794009941498,
+"valor": 134,
+"fecha": "2026-12-13",
+"n": 15,
+"region": "mixta"
+}
+]
 }
