@@ -549,6 +549,12 @@ function reducer(state,action){
       });
       next={...state,products,historial,vendidosAplicado:actualizado};break;
     }
+    case "AJUSTES_1812B":{
+      // Repaso PAL 18/12/2026: valores puestos a mano corregidos con ventas PAL (Lumiere PAL 245-280; Dagdan PAL ~139)
+      const fix={1:260,1761700000031:140};const ts="2026-12-18";
+      const products=state.products.map(p=>{if(!(p.id in fix)) return p;const ph=[...(p.priceHistory||[])];ph.push({date:ts,price:fix[p.id]});return {...p,valorMercado:fix[p.id],valorFecha:ts,priceHistory:ph};});
+      next={...state,products,flags:{...(state.flags||{}),ajustes1812b:true}};break;
+    }
     case "AJUSTES_1812A":{
       // Metroid Ravenous Edicion Especial vendido en eBay (preventa) el 17/12/2026: 199 + 50 envio = 249, tarifas 30,04. Unidad pagada en El Corte Ingles a 119. Sale el 28/01/2027.
       const pid=1766000000001,mid=1766000000002;
@@ -2477,6 +2483,7 @@ function App(){
     if(!f.ajustes0312j){dispatch({type:"AJUSTES_0312J"});setTimeout(()=>subirNube(),43000);}
     if(!f.ajustes0712a){dispatch({type:"AJUSTES_0712A"});setTimeout(()=>subirNube(),44000);}
     if(!f.ajustes1812a){dispatch({type:"AJUSTES_1812A"});setTimeout(()=>subirNube(),45000);}
+    if(!f.ajustes1812b){dispatch({type:"AJUSTES_1812B"});setTimeout(()=>subirNube(),46000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
