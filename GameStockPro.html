@@ -549,6 +549,14 @@ function reducer(state,action){
       });
       next={...state,products,historial,vendidosAplicado:actualizado};break;
     }
+    case "AJUSTES_2512A":{
+      // Lote de sobres de mejora Dominio Delta ES, comprado en Amazon por invitación a 29,94 € (Juan, 25/12). Valor = PVP tiendas ES ~39,90
+      const ts="2026-12-25";
+      const n={...EMPTY_P,id:1766700000001,categoria:"Cartas",condicion:"Precintado",edicion:"Estándar",ebayData:null,priceHistory:[{date:ts,price:40}],valorFuente:"manual",valorFecha:ts,region:"ES",
+        nombre:"Megaevolución Dominio Delta Lote de sobres de mejora – ES (de camino)",sku:"PKM-DRE-BB-ES",stock:1,precioCompra:29.94,valorMercado:40,fechaCompra:ts};
+      const products=state.products.some(p=>p.id===n.id)?state.products:[...state.products,n];
+      next={...state,products,flags:{...(state.flags||{}),ajustes2512a:true}};break;
+    }
     case "AJUSTES_1912A":{
       // Reebok Nano X (H04708): el modelo real es Wonder Woman, no Horizon Blue (confirmado por Juan 19/12)
       const products=state.products.map(p=>p.id===315?{...p,nombre:"Reebok Nano X – Wonder Woman T44"}:p);
@@ -2497,6 +2505,7 @@ function App(){
     if(!f.ajustes1812b){dispatch({type:"AJUSTES_1812B"});setTimeout(()=>subirNube(),46000);}
     if(!f.ajustes1812c){dispatch({type:"AJUSTES_1812C"});setTimeout(()=>subirNube(),47000);}
     if(!f.ajustes1912a){dispatch({type:"AJUSTES_1912A"});setTimeout(()=>subirNube(),48000);}
+    if(!f.ajustes2512a){dispatch({type:"AJUSTES_2512A"});setTimeout(()=>subirNube(),50000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
