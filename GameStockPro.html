@@ -549,6 +549,11 @@ function reducer(state,action){
       });
       next={...state,products,historial,vendidosAplicado:actualizado};break;
     }
+    case "AJUSTES_2812C":{
+      // Ultraprémium Mega-Charizard X ex: coste real 140 € (Juan, 28/12)
+      const products=state.products.map(p=>p.id===1760900000003?{...p,precioCompra:140}:p);
+      next={...state,products,flags:{...(state.flags||{}),ajustes2812c:true}};break;
+    }
     case "AJUSTES_2812B":{
       // The Nightmare Box (Nightmare Collection) Vol. 1 y Vol. 2 PS5, 14,99 € cada una (Juan, 28/12). Valor = coste hasta tener vendidos
       const ts="2026-12-28";
@@ -2532,6 +2537,7 @@ function App(){
     if(!f.ajustes2512b){dispatch({type:"AJUSTES_2512B"});setTimeout(()=>subirNube(),52000);}
     if(!f.ajustes2812a){dispatch({type:"AJUSTES_2812A"});setTimeout(()=>subirNube(),54000);}
     if(!f.ajustes2812b){dispatch({type:"AJUSTES_2812B"});setTimeout(()=>subirNube(),56000);}
+    if(!f.ajustes2812c){dispatch({type:"AJUSTES_2812C"});setTimeout(()=>subirNube(),58000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
