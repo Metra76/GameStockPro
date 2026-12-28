@@ -549,6 +549,16 @@ function reducer(state,action){
       });
       next={...state,products,historial,vendidosAplicado:actualizado};break;
     }
+    case "AJUSTES_2812B":{
+      // The Nightmare Box (Nightmare Collection) Vol. 1 y Vol. 2 PS5, 14,99 € cada una (Juan, 28/12). Valor = coste hasta tener vendidos
+      const ts="2026-12-28";
+      const base={...EMPTY_P,categoria:"PS5",condicion:"Precintado",edicion:"Estándar",ebayData:null,priceHistory:[{date:ts,price:14.99}],valorFuente:"manual",valorFecha:ts,region:"PAL",stock:1,precioCompra:14.99,valorMercado:14.99,fechaCompra:ts};
+      const nuevos=[
+        {...base,id:1766700000003,nombre:"The Nightmare Box Vol. 1 (Nightmare Collection) – PS5",sku:"PS5-NMBOX-1"},
+        {...base,id:1766700000004,nombre:"The Nightmare Box Vol. 2 (Nightmare Collection) – PS5",sku:"PS5-NMBOX-2"},
+      ].filter(n=>!state.products.some(p=>p.id===n.id));
+      next={...state,products:[...state.products,...nuevos],flags:{...(state.flags||{}),ajustes2812b:true}};break;
+    }
     case "AJUSTES_2812A":{
       // Colección Ultra Premium 30.º Aniversario ES, Carrefour pedido 77644267, 249,99 €, llega el 01/01/2027 (Juan, 28/12). Valor = coste hasta tener vendidos reales
       const ts="2026-12-28";
@@ -2521,6 +2531,7 @@ function App(){
     if(!f.ajustes2512a){dispatch({type:"AJUSTES_2512A"});setTimeout(()=>subirNube(),50000);}
     if(!f.ajustes2512b){dispatch({type:"AJUSTES_2512B"});setTimeout(()=>subirNube(),52000);}
     if(!f.ajustes2812a){dispatch({type:"AJUSTES_2812A"});setTimeout(()=>subirNube(),54000);}
+    if(!f.ajustes2812b){dispatch({type:"AJUSTES_2812B"});setTimeout(()=>subirNube(),56000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
