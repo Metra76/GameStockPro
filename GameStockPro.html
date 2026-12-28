@@ -549,6 +549,14 @@ function reducer(state,action){
       });
       next={...state,products,historial,vendidosAplicado:actualizado};break;
     }
+    case "AJUSTES_2812A":{
+      // Colección Ultra Premium 30.º Aniversario ES, Carrefour pedido 77644267, 249,99 €, llega el 01/01/2027 (Juan, 28/12). Valor = coste hasta tener vendidos reales
+      const ts="2026-12-28";
+      const n={...EMPTY_P,id:1766700000002,categoria:"Cartas",condicion:"Precintado",edicion:"Estándar",ebayData:null,priceHistory:[{date:ts,price:249.99}],valorFuente:"manual",valorFecha:ts,region:"ES",
+        nombre:"Colección Ultra Premium Celebración 30.º Aniversario – ES (de camino)",sku:"PKM-30TH-UPC-ES",stock:1,precioCompra:249.99,valorMercado:249.99,fechaCompra:ts};
+      const products=state.products.some(p=>p.id===n.id)?state.products:[...state.products,n];
+      next={...state,products,flags:{...(state.flags||{}),ajustes2812a:true}};break;
+    }
     case "AJUSTES_2512B":{
       // Dominio Delta: Juan pide quitar el "(de camino)" (25/12)
       const products=state.products.map(p=>p.id===1766700000001?{...p,nombre:"Megaevolución Dominio Delta Lote de sobres de mejora – ES"}:p);
@@ -2512,6 +2520,7 @@ function App(){
     if(!f.ajustes1912a){dispatch({type:"AJUSTES_1912A"});setTimeout(()=>subirNube(),48000);}
     if(!f.ajustes2512a){dispatch({type:"AJUSTES_2512A"});setTimeout(()=>subirNube(),50000);}
     if(!f.ajustes2512b){dispatch({type:"AJUSTES_2512B"});setTimeout(()=>subirNube(),52000);}
+    if(!f.ajustes2812a){dispatch({type:"AJUSTES_2812A"});setTimeout(()=>subirNube(),54000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
