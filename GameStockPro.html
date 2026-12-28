@@ -549,14 +549,19 @@ function reducer(state,action){
       });
       next={...state,products,historial,vendidosAplicado:actualizado};break;
     }
+    case "AJUSTES_2812E":{
+      // Ultraprémium Mega-Charizard X ex: coste real 120 € (confirmado por Juan, 28/12)
+      const products=state.products.map(p=>p.id===1760900000003?{...p,precioCompra:120}:p);
+      next={...state,products,flags:{...(state.flags||{}),ajustes2812e:true}};break;
+    }
     case "AJUSTES_2812D":{
       // Ultraprémium Mega-Charizard X ex: coste real 130 € (corregido por Juan, 28/12)
-      const products=state.products.map(p=>p.id===1760900000003?{...p,precioCompra:130}:p);
+      const products=state.products.map(p=>p.id===1760900000003?{...p,precioCompra:120}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes2812d:true}};break;
     }
     case "AJUSTES_2812C":{
       // Ultraprémium Mega-Charizard X ex: coste real 140 € (Juan, 28/12)
-      const products=state.products.map(p=>p.id===1760900000003?{...p,precioCompra:130}:p);
+      const products=state.products.map(p=>p.id===1760900000003?{...p,precioCompra:120}:p);
       next={...state,products,flags:{...(state.flags||{}),ajustes2812c:true}};break;
     }
     case "AJUSTES_2812B":{
@@ -2544,6 +2549,7 @@ function App(){
     if(!f.ajustes2812b){dispatch({type:"AJUSTES_2812B"});setTimeout(()=>subirNube(),56000);}
     if(!f.ajustes2812c){dispatch({type:"AJUSTES_2812C"});setTimeout(()=>subirNube(),58000);}
     if(!f.ajustes2812d){dispatch({type:"AJUSTES_2812D"});setTimeout(()=>subirNube(),60000);}
+    if(!f.ajustes2812e){dispatch({type:"AJUSTES_2812E"});setTimeout(()=>subirNube(),62000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
