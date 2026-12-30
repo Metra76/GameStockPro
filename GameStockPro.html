@@ -549,6 +549,14 @@ function reducer(state,action){
       });
       next={...state,products,historial,vendidosAplicado:actualizado};break;
     }
+    case "AJUSTES_3012A":{
+      // The Nightmare Box Vol. 3 PS5, 19,95 € (Juan, 30/12). Valor = coste hasta tener vendidos
+      const ts="2026-12-30";
+      const n={...EMPTY_P,id:1767000000001,categoria:"PS5",condicion:"Precintado",edicion:"Estándar",ebayData:null,priceHistory:[{date:ts,price:19.95}],valorFuente:"manual",valorFecha:ts,region:"PAL",stock:1,precioCompra:19.95,valorMercado:19.95,fechaCompra:ts,
+        nombre:"The Nightmare Box Vol. 3 (Nightmare Collection) – PS5",sku:"PS5-NMBOX-3"};
+      const products=state.products.some(p=>p.id===n.id)?state.products:[...state.products,n];
+      next={...state,products,flags:{...(state.flags||{}),ajustes3012a:true}};break;
+    }
     case "AJUSTES_2912B":{
       // Duskbloods: precio final 179,99 €/ud (web de GAME)
       const reservas=(state.reservas||[]).map(r=>r.id===1766900000001?{...r,costeTotal:359.98,costePendiente:339.98,precioFinal:179.99,notas:"Reservadas 29/12/2026, 2 uds con 10 € de señal cada una (op. 0130017630 a nombre de Desiree, recogida Pg. de Gràcia 122). PVP GAME 179,99 €/ud. Es la Edición Coleccionista: Game-Key Card (no cartucho), vinilo, libro de arte, 8 cartas tarot, SteelBook, 4 pines, figura. Agotada en GAME"}:r);
@@ -2566,6 +2574,7 @@ function App(){
     if(!f.ajustes2812e){dispatch({type:"AJUSTES_2812E"});setTimeout(()=>subirNube(),62000);}
     if(!f.ajustes2912a){dispatch({type:"AJUSTES_2912A"});setTimeout(()=>subirNube(),64000);}
     if(!f.ajustes2912b){dispatch({type:"AJUSTES_2912B"});setTimeout(()=>subirNube(),66000);}
+    if(!f.ajustes3012a){dispatch({type:"AJUSTES_3012A"});setTimeout(()=>subirNube(),68000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
