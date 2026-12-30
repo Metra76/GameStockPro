@@ -549,13 +549,19 @@ function reducer(state,action){
       });
       next={...state,products,historial,vendidosAplicado:actualizado};break;
     }
+    case "AJUSTES_3012C":{
+      // Injustice 3 Collector's PC y PS5: PVP 299,99 (Juan, 30/12)
+      const fix={1767000000012:"PC",1767000000013:"PS5"};
+      const reservas=(state.reservas||[]).map(r=>fix[r.id]?{...r,costeTotal:299.99,costePendiente:279.99,precioFinal:299.99,notas:"Reservada 30/12/2026 con 20 € de señal"+(r.id===1767000000013?" (supuesta)":"")+"; PVP 299,99"}:r);
+      next={...state,reservas,flags:{...(state.flags||{}),ajustes3012c:true}};break;
+    }
     case "AJUSTES_3012B":{
       // Juan 30/12/2026: reservas Injustice 3 en GAME (sale 24/04/2027 según GAME): Premium Switch 2 (5 de señal, 104,99), Collector's PC (20 de señal) y Collector's PS5 (señal y precio por confirmar)
       const base={...EMPTY_R,lanzamiento:"2027-04-24",tienda:"GAME",urlTienda:"https://www.game.es",unidades:1,costePendiente:0};
       const nuevas=[
         {...base,id:1767000000011,nombre:"Injustice 3 – Premium Edition",plataforma:"Switch 2",precioReserva:5,costeTotal:104.99,costePendiente:99.99,precioFinal:104.99,notas:"Reservada 30/12/2026 con 5 € de señal. Formato tarjeta llave de juego"},
-        {...base,id:1767000000012,nombre:"Injustice 3 – Collector's Edition",plataforma:"PC",precioReserva:20,costeTotal:20,precioFinal:0,notas:"Reservada 30/12/2026 con 20 € de señal; precio final por confirmar"},
-        {...base,id:1767000000013,nombre:"Injustice 3 – Collector's Edition",plataforma:"PS5",precioReserva:20,costeTotal:20,precioFinal:0,notas:"Reservada 30/12/2026; señal supuesta 20 € como la de PC y precio final por confirmar"}
+        {...base,id:1767000000012,nombre:"Injustice 3 – Collector's Edition",plataforma:"PC",precioReserva:20,costeTotal:299.99,costePendiente:279.99,precioFinal:299.99,notas:"Reservada 30/12/2026 con 20 € de señal; PVP 299,99"},
+        {...base,id:1767000000013,nombre:"Injustice 3 – Collector's Edition",plataforma:"PS5",precioReserva:20,costeTotal:299.99,costePendiente:279.99,precioFinal:299.99,notas:"Reservada 30/12/2026; PVP 299,99; señal supuesta 20 € como la de PC"}
       ];
       const ids=new Set((state.reservas||[]).map(r=>r.id));
       const reservas=[...(state.reservas||[]),...nuevas.filter(r=>!ids.has(r.id))];
@@ -2588,6 +2594,7 @@ function App(){
     if(!f.ajustes2912b){dispatch({type:"AJUSTES_2912B"});setTimeout(()=>subirNube(),66000);}
     if(!f.ajustes3012a){dispatch({type:"AJUSTES_3012A"});setTimeout(()=>subirNube(),68000);}
     if(!f.ajustes3012b){dispatch({type:"AJUSTES_3012B"});setTimeout(()=>subirNube(),70000);}
+    if(!f.ajustes3012c){dispatch({type:"AJUSTES_3012C"});setTimeout(()=>subirNube(),72000);}
     // Ventas reales del repaso semanal
     fetch("vendidos.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{
       if(v&&v.actualizado&&v.actualizado!==stateRef.current.vendidosAplicado&&(v.items||[]).length){dispatch({type:"APLICAR_VENDIDOS",payload:v});setTimeout(()=>subirNube(),10000);}
